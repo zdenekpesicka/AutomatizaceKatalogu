@@ -177728,70 +177728,6 @@
       ]
     },
     {
-      "id": "misto-7173431",
-      "kodAdresnihoMista": 7173431,
-      "adresa": {
-        "ulice": "Sládkova",
-        "cisloDomovni": 219,
-        "cisloOrientacni": null,
-        "psc": "33808",
-        "obec": "Zbiroh",
-        "kodObce": "560260",
-        "castObce": "Zbiroh",
-        "okres": "Rokycany",
-        "kodOkresu": "CZ0326",
-        "kraj": "Plzeňský kraj",
-        "kodKraje": "CZ032"
-      },
-      "souradnice": {
-        "lat": 49.8516413,
-        "lng": 13.7676244
-      },
-      "kategorie": [
-        "pecovatelske",
-        "terenni"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "mpsv-5879",
-          "zdroj": "MPSV",
-          "nazev": "Koloběh života z.s.",
-          "poskytovatel": {
-            "nazev": "Koloběh života z.s.",
-            "ico": "03677869"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/4",
-            "nazev": "pečovatelská služba"
-          },
-          "formy": [
-            {
-              "forma": "ter",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 7
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2018-06-01",
-          "datumPoskytovaniDo": null,
-          "kontakt": {
-            "weby": [],
-            "emaily": [
-              "hankakotvova@seznam.cz"
-            ],
-            "telefony": [
-              "776 801 044"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "misto-21895724",
       "kodAdresnihoMista": 21895724,
       "adresa": {
@@ -197464,68 +197400,6 @@
             ],
             "telefony": [
               "+420382213186"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "misto-13688685",
-      "kodAdresnihoMista": 13688685,
-      "adresa": {
-        "ulice": "Masarykovo náměstí",
-        "cisloDomovni": 39,
-        "cisloOrientacni": "17",
-        "psc": "69701",
-        "obec": "Kyjov",
-        "kodObce": "586307",
-        "castObce": "Kyjov",
-        "okres": "Hodonín",
-        "kodOkresu": "CZ0645",
-        "kraj": "Jihomoravský kraj",
-        "kodKraje": "CZ064"
-      },
-      "souradnice": {
-        "lat": 49.010143,
-        "lng": 17.124106
-      },
-      "kategorie": [
-        "pecovatelske",
-        "terenni"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "mpsv-7588",
-          "zdroj": "MPSV",
-          "nazev": "Mobilka s.r.o.",
-          "poskytovatel": {
-            "nazev": "Mobilka s.r.o.",
-            "ico": "24403768"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/4",
-            "nazev": "pečovatelská služba"
-          },
-          "formy": [
-            {
-              "forma": "ter",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 3
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2026-07-01",
-          "datumPoskytovaniDo": null,
-          "kontakt": {
-            "weby": [],
-            "emaily": [],
-            "telefony": [
-              "775 546 466"
             ]
           }
         }

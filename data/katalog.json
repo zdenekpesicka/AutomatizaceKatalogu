@@ -1834,7 +1834,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": true,
+      "poskytujeZdravotniPeci": false,
       "sluzby": [
         {
           "id": "mpsv-29",
@@ -4014,7 +4014,7 @@
         "domovy",
         "terenni"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-49",
@@ -19827,7 +19827,7 @@
               "http://www.fchltm.cz"
             ],
             "emaily": [
-              "ds@fchltm.charita.cz"
+              "info@litomerice.charita.cz"
             ],
             "telefony": [
               "+420417770013"
@@ -30650,7 +30650,7 @@
         {
           "id": "uzis-48457",
           "zdroj": "UZIS",
-          "nazev": "Diecézní Charita Brno, Oblastní charita  Znojmo",
+          "nazev": "Diecézní Charita Brno, Oblastní charita Znojmo",
           "poskytovatel": {
             "nazev": "Diecézní charita Brno",
             "ico": "44990260"
@@ -34477,7 +34477,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-543",
@@ -52202,6 +52202,80 @@
       ]
     },
     {
+      "id": "misto-26646234",
+      "kodAdresnihoMista": 26646234,
+      "adresa": {
+        "ulice": "Bělojarská",
+        "cisloDomovni": 2119,
+        "cisloOrientacni": null,
+        "psc": "34701",
+        "obec": "Tachov",
+        "kodObce": "560715",
+        "castObce": "Tachov",
+        "okres": "Tachov",
+        "kodOkresu": "CZ0327",
+        "kraj": "Plzeňský kraj",
+        "kodKraje": "CZ032"
+      },
+      "souradnice": {
+        "lat": 49.7999544,
+        "lng": 12.6379636
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-807",
+          "zdroj": "MPSV",
+          "nazev": "Oblastní spolek Českého červeného kříže v Tachově",
+          "poskytovatel": {
+            "nazev": "Oblastní spolek Českého červeného kříže Tachov",
+            "ico": "00426032"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 5
+                }
+              ]
+            },
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "tachov@cervenykriz.eu"
+            ],
+            "telefony": [
+              "374 722 134"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-12232572",
       "kodAdresnihoMista": 12232572,
       "adresa": {
@@ -54771,7 +54845,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-845",
@@ -57347,7 +57421,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-895",
@@ -59622,7 +59696,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-944",
@@ -77358,7 +77432,7 @@
         "pecovatelske",
         "terenni"
       ],
-      "poskytujeZdravotniPeci": true,
+      "poskytujeZdravotniPeci": false,
       "sluzby": [
         {
           "id": "mpsv-1290",
@@ -90124,7 +90198,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-1588",
@@ -91035,7 +91109,7 @@
         {
           "id": "uzis-23942",
           "zdroj": "UZIS",
-          "nazev": "Charita Valašské Meziříčí ",
+          "nazev": "Charita Valašské Meziříčí",
           "poskytovatel": {
             "nazev": "Charita Valašské Meziříčí",
             "ico": "47997885"
@@ -98167,7 +98241,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -98542,9 +98616,9 @@
         {
           "id": "uzis-160456",
           "zdroj": "UZIS",
-          "nazev": "LCC domácí péče, s.r.o.",
+          "nazev": "PROMEDICUS KH s.r.o.",
           "poskytovatel": {
-            "nazev": "LCC domácí péče, s.r.o.",
+            "nazev": "PROMEDICUS KH s.r.o.",
             "ico": "27628418"
           },
           "druhSluzby": {
@@ -104561,7 +104635,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": true,
+      "poskytujeZdravotniPeci": false,
       "sluzby": [
         {
           "id": "mpsv-1897",
@@ -106265,8 +106339,10 @@
             "kod": "180",
             "nazev": "Hospic"
           },
-          "oborPece": null,
-          "oboryPece": [],
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
           "kontakt": {
             "weby": [
               "http://www.hospicpt.cz"
@@ -106918,7 +106994,7 @@
         {
           "id": "uzis-46939",
           "zdroj": "UZIS",
-          "nazev": "Sanus Brno ",
+          "nazev": "Sanus Brno",
           "poskytovatel": {
             "nazev": "Sanus Brno, z. s.",
             "ico": "26537231"
@@ -118711,8 +118787,7 @@
       },
       "kategorie": [
         "pecovatelske",
-        "poradenstvi",
-        "terenni"
+        "poradenstvi"
       ],
       "poskytujeZdravotniPeci": false,
       "sluzby": [
@@ -118753,54 +118828,6 @@
             "telefony": [
               "224 872 100",
               "774 643 545"
-            ]
-          }
-        },
-        {
-          "id": "mpsv-7077",
-          "zdroj": "MPSV",
-          "nazev": "Kontaktní centrum pro oběti nacismu",
-          "poskytovatel": {
-            "nazev": "Živá paměť, o.p.s.",
-            "ico": "27105300"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/33",
-            "nazev": "sociální rehabilitace"
-          },
-          "formy": [
-            {
-              "forma": "amb",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 2
-                }
-              ]
-            },
-            {
-              "forma": "ter",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 2
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2024-05-01",
-          "datumPoskytovaniDo": "2026-12-01",
-          "kontakt": {
-            "weby": [
-              "www.zivapamet.cz"
-            ],
-            "emaily": [
-              "info@zivapamet.cz"
-            ],
-            "telefony": [
-              "224 872 750"
             ]
           }
         }
@@ -126423,7 +126450,7 @@
           "zdroj": "UZIS",
           "nazev": "GERIANA - Domácí zdravotní péče s.r.o.",
           "poskytovatel": {
-            "nazev": "GERIANA - Domácí zdravotní péče s.r.o.",
+            "nazev": "PROMEDICUS Opava s.r.o.",
             "ico": "04965396"
           },
           "druhSluzby": {
@@ -128426,7 +128453,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-2475",
@@ -128492,7 +128519,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-3718",
@@ -133871,7 +133898,7 @@
           "zdroj": "UZIS",
           "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
           "poskytovatel": {
-            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
+            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10, příspěvková organizace",
             "ico": "70873241"
           },
           "druhSluzby": {
@@ -134002,7 +134029,7 @@
           "zdroj": "UZIS",
           "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
           "poskytovatel": {
-            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
+            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10, příspěvková organizace",
             "ico": "70873241"
           },
           "druhSluzby": {
@@ -134182,7 +134209,7 @@
           "zdroj": "UZIS",
           "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
           "poskytovatel": {
-            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
+            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10, příspěvková organizace",
             "ico": "70873241"
           },
           "druhSluzby": {
@@ -134312,7 +134339,7 @@
           "zdroj": "UZIS",
           "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
           "poskytovatel": {
-            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10",
+            "nazev": "Centrum sociální a ošetřovatelské pomoci v Praze 10, příspěvková organizace",
             "ico": "70873241"
           },
           "druhSluzby": {
@@ -151313,7 +151340,7 @@
         {
           "id": "uzis-55830",
           "zdroj": "UZIS",
-          "nazev": "AMICA CENTRUM, s.r.o., LDN ",
+          "nazev": "AMICA CENTRUM, s.r.o., LDN",
           "poskytovatel": {
             "nazev": "AMICA CENTRUM s.r.o.",
             "ico": "18233392"
@@ -162201,9 +162228,9 @@
         {
           "id": "uzis-160309",
           "zdroj": "UZIS",
-          "nazev": "LCC domácí péče, s.r.o.",
+          "nazev": "PROMEDICUS KH s.r.o.",
           "poskytovatel": {
-            "nazev": "LCC domácí péče, s.r.o.",
+            "nazev": "PROMEDICUS KH s.r.o.",
             "ico": "27628418"
           },
           "druhSluzby": {
@@ -162383,9 +162410,9 @@
         {
           "id": "uzis-63978",
           "zdroj": "UZIS",
-          "nazev": "LCC domácí péče  s.r.o.",
+          "nazev": "PROMEDICUS KH s.r.o.",
           "poskytovatel": {
-            "nazev": "LCC domácí péče, s.r.o.",
+            "nazev": "PROMEDICUS KH s.r.o.",
             "ico": "27628418"
           },
           "druhSluzby": {
@@ -173579,7 +173606,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": true,
+      "poskytujeZdravotniPeci": false,
       "sluzby": [
         {
           "id": "mpsv-5325",
@@ -176109,7 +176136,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-5714",
@@ -177361,8 +177388,7 @@
         "lng": 14.5796053
       },
       "kategorie": [
-        "terenni",
-        "zdravi"
+        "terenni"
       ],
       "poskytujeZdravotniPeci": false,
       "sluzby": [
@@ -177402,30 +177428,6 @@
             "telefony": [
               "601 107 810"
             ]
-          }
-        },
-        {
-          "id": "uzis-131749",
-          "zdroj": "UZIS",
-          "nazev": "DOMÁCÍ PÉČE Spirit s.r.o.",
-          "poskytovatel": {
-            "nazev": "DOMÁCÍ PÉČE Spirit s.r.o.",
-            "ico": "05943841"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [
-              "www.pece24.cz"
-            ],
-            "emaily": [],
-            "telefony": []
           }
         }
       ]
@@ -177722,6 +177724,70 @@
             ],
             "telefony": [
               "727 961 766"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-7171757",
+      "kodAdresnihoMista": 7171757,
+      "adresa": {
+        "ulice": "Majerové",
+        "cisloDomovni": 44,
+        "cisloOrientacni": null,
+        "psc": "33808",
+        "obec": "Zbiroh",
+        "kodObce": "560260",
+        "castObce": "Zbiroh",
+        "okres": "Rokycany",
+        "kodOkresu": "CZ0326",
+        "kraj": "Plzeňský kraj",
+        "kodKraje": "CZ032"
+      },
+      "souradnice": {
+        "lat": 49.8599561,
+        "lng": 13.7728642
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-5879",
+          "zdroj": "MPSV",
+          "nazev": "Koloběh života z.s.",
+          "poskytovatel": {
+            "nazev": "Koloběh života z.s.",
+            "ico": "03677869"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 7
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2018-06-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "hankakotvova@seznam.cz"
+            ],
+            "telefony": [
+              "776 801 044"
             ]
           }
         }
@@ -197160,7 +197226,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-7574",
@@ -197400,6 +197466,68 @@
             ],
             "telefony": [
               "+420382213186"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-13692933",
+      "kodAdresnihoMista": 13692933,
+      "adresa": {
+        "ulice": "Svatoborská",
+        "cisloDomovni": 495,
+        "cisloOrientacni": "18",
+        "psc": "69701",
+        "obec": "Kyjov",
+        "kodObce": "586307",
+        "castObce": "Kyjov",
+        "okres": "Hodonín",
+        "kodOkresu": "CZ0645",
+        "kraj": "Jihomoravský kraj",
+        "kodKraje": "CZ064"
+      },
+      "souradnice": {
+        "lat": 49.0084779,
+        "lng": 17.1207834
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7588",
+          "zdroj": "MPSV",
+          "nazev": "Mobilka s.r.o.",
+          "poskytovatel": {
+            "nazev": "Mobilka s.r.o.",
+            "ico": "24403768"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 3
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2026-07-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [],
+            "telefony": [
+              "775 546 466"
             ]
           }
         }
@@ -197985,7 +198113,7 @@
       "kategorie": [
         "domovy"
       ],
-      "poskytujeZdravotniPeci": false,
+      "poskytujeZdravotniPeci": true,
       "sluzby": [
         {
           "id": "mpsv-7691",
@@ -198087,6 +198215,330 @@
             ],
             "telefony": [
               "739 900 897"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-20429118",
+      "kodAdresnihoMista": 20429118,
+      "adresa": {
+        "ulice": "tř. T. G. Masaryka",
+        "cisloDomovni": null,
+        "cisloOrientacni": "1108",
+        "psc": "73801",
+        "obec": "Frýdek-Místek",
+        "kodObce": "598003",
+        "castObce": null,
+        "okres": "Frýdek-Místek",
+        "kodOkresu": "CZ0802",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": 49.6813008,
+        "lng": 18.3555814
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-184071",
+          "zdroj": "UZIS",
+          "nazev": "Domácí péče Včelka Ostrava s.r.o.",
+          "poskytovatel": {
+            "nazev": "Domácí péče Včelka Ostrava s.r.o.",
+            "ico": "29383978"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [
+              "http://www.pecevcelka.cz"
+            ],
+            "emaily": [],
+            "telefony": [
+              "+420601152011"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-24247529",
+      "kodAdresnihoMista": 24247529,
+      "adresa": {
+        "ulice": "Žižkova",
+        "cisloDomovni": null,
+        "cisloOrientacni": "2379/54a",
+        "psc": "73301",
+        "obec": "Karviná",
+        "kodObce": "598917",
+        "castObce": null,
+        "okres": "Karviná",
+        "kodOkresu": "CZ0803",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": 49.8629618,
+        "lng": 18.557488
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-184070",
+          "zdroj": "UZIS",
+          "nazev": "Domácí péče Včelka Ostrava s.r.o.",
+          "poskytovatel": {
+            "nazev": "Domácí péče Včelka Ostrava s.r.o.",
+            "ico": "29383978"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [
+              "http://www.pecevcelka.cz"
+            ],
+            "emaily": [],
+            "telefony": [
+              "+420601152011"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-26181142",
+      "kodAdresnihoMista": 26181142,
+      "adresa": {
+        "ulice": "Zemědělská",
+        "cisloDomovni": null,
+        "cisloOrientacni": "1091/3b",
+        "psc": "50003",
+        "obec": "Hradec Králové",
+        "kodObce": "569810",
+        "castObce": null,
+        "okres": "Hradec Králové",
+        "kodOkresu": "CZ0521",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.2194155,
+        "lng": 15.8710587
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-184054",
+          "zdroj": "UZIS",
+          "nazev": "SESTŘIČKA.CZ - DOMÁCÍ PÉČE SVITAVSKO s.r.o.",
+          "poskytovatel": {
+            "nazev": "SESTŘIČKA.CZ - DOMÁCÍ PÉČE SVITAVSKO s.r.o.",
+            "ico": "06154093"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "smeralova@seznam.cz"
+            ],
+            "telefony": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-25343874",
+      "kodAdresnihoMista": 25343874,
+      "adresa": {
+        "ulice": "Jungmannova",
+        "cisloDomovni": null,
+        "cisloOrientacni": "1103",
+        "psc": "50601",
+        "obec": "Jičín",
+        "kodObce": "572659",
+        "castObce": null,
+        "okres": "Jičín",
+        "kodOkresu": "CZ0522",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.4336549,
+        "lng": 15.3574264
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-184053",
+          "zdroj": "UZIS",
+          "nazev": "SESTŘIČKA.CZ - DOMÁCÍ PÉČE SVITAVSKO s.r.o.",
+          "poskytovatel": {
+            "nazev": "SESTŘIČKA.CZ - DOMÁCÍ PÉČE SVITAVSKO s.r.o.",
+            "ico": "06154093"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "smeralova@seznam.cz"
+            ],
+            "telefony": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-21504342",
+      "kodAdresnihoMista": 21504342,
+      "adresa": {
+        "ulice": "Tyršova",
+        "cisloDomovni": null,
+        "cisloOrientacni": "682",
+        "psc": "33901",
+        "obec": "Klatovy",
+        "kodObce": "555771",
+        "castObce": null,
+        "okres": "Klatovy",
+        "kodOkresu": "CZ0322",
+        "kraj": "Plzeňský kraj",
+        "kodKraje": "CZ032"
+      },
+      "souradnice": {
+        "lat": 49.3917582,
+        "lng": 13.2932679
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-183922",
+          "zdroj": "UZIS",
+          "nazev": "Hospic svatého Lazara z.s.",
+          "poskytovatel": {
+            "nazev": "Hospic svatého Lazara z.s.",
+            "ico": "66361508"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "paliativní medicína",
+          "oboryPece": [
+            "paliativní medicína"
+          ],
+          "kontakt": {
+            "weby": [
+              "http://hsl.cz"
+            ],
+            "emaily": [
+              "hospic@hsl.cz"
+            ],
+            "telefony": [
+              "+420377431381"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-24737399",
+      "kodAdresnihoMista": 24737399,
+      "adresa": {
+        "ulice": "Jilemnického",
+        "cisloDomovni": null,
+        "cisloOrientacni": "163",
+        "psc": "56201",
+        "obec": "Ústí nad Orlicí",
+        "kodObce": "579891",
+        "castObce": null,
+        "okres": "Ústí nad Orlicí",
+        "kodOkresu": "CZ0534",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 49.9723805,
+        "lng": 16.392162
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-183747",
+          "zdroj": "UZIS",
+          "nazev": "Advantis Medical s.r.o.",
+          "poskytovatel": {
+            "nazev": "Advantis Medical s.r.o.",
+            "ico": "24774880"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [
+              "http://www.advantismedical.cz"
+            ],
+            "emaily": [
+              "ivana.mareckova@euc.cz"
+            ],
+            "telefony": [
+              "+420773380738"
             ]
           }
         }
@@ -198256,6 +198708,62 @@
       ]
     },
     {
+      "id": "misto-6392121",
+      "kodAdresnihoMista": 6392121,
+      "adresa": {
+        "ulice": "V Lesoparku",
+        "cisloDomovni": null,
+        "cisloOrientacni": "81",
+        "psc": "25226",
+        "obec": "Třebotov",
+        "kodObce": "539759",
+        "castObce": null,
+        "okres": "Praha-západ",
+        "kodOkresu": "CZ020A",
+        "kraj": "Středočeský kraj",
+        "kodKraje": "CZ020"
+      },
+      "souradnice": {
+        "lat": 49.9704228,
+        "lng": 14.2940063
+      },
+      "kategorie": [
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-183564",
+          "zdroj": "UZIS",
+          "nazev": "Domov třetího věku s.r.o., Nemocnice Třebotov",
+          "poskytovatel": {
+            "nazev": "Domov třetího věku s.r.o.",
+            "ico": "06934226"
+          },
+          "druhSluzby": {
+            "kod": "105",
+            "nazev": "Nemocnice následné péče"
+          },
+          "oborPece": "Fyzioterapeut",
+          "oboryPece": [
+            "Fyzioterapeut",
+            "geriatrie",
+            "Nutriční terapeut",
+            "vnitřní lékařství"
+          ],
+          "kontakt": {
+            "weby": [
+              "https://dumzitykabatove.cz"
+            ],
+            "emaily": [
+              "info@dumzitykabatove.cz"
+            ],
+            "telefony": []
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-20801866",
       "kodAdresnihoMista": 20801866,
       "adresa": {
@@ -198293,8 +198801,9 @@
             "kod": "350",
             "nazev": "Domácí zdravotní péče"
           },
-          "oborPece": "Všeobecná sestra",
+          "oborPece": "paliativní medicína",
           "oboryPece": [
+            "paliativní medicína",
             "Všeobecná sestra"
           ],
           "kontakt": {
@@ -198441,7 +198950,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -198794,7 +199303,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -199242,7 +199751,7 @@
         {
           "id": "uzis-182734",
           "zdroj": "UZIS",
-          "nazev": "Diecézní charita Brno, Oblastní chararita Žďár nad Sázavou",
+          "nazev": "Diecézní charita Brno, Oblastní charita Žďár nad Sázavou",
           "poskytovatel": {
             "nazev": "Diecézní charita Brno",
             "ico": "44990260"
@@ -200604,7 +201113,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -200686,7 +201195,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -201029,62 +201538,6 @@
       ]
     },
     {
-      "id": "misto-926248",
-      "kodAdresnihoMista": 926248,
-      "adresa": {
-        "ulice": "náměstí Augustina Němejce",
-        "cisloDomovni": null,
-        "cisloOrientacni": "127",
-        "psc": "33501",
-        "obec": "Nepomuk",
-        "kodObce": "558109",
-        "castObce": null,
-        "okres": "Plzeň-jih",
-        "kodOkresu": "CZ0324",
-        "kraj": "Plzeňský kraj",
-        "kodKraje": "CZ032"
-      },
-      "souradnice": {
-        "lat": 49.4860397,
-        "lng": 13.5826868
-      },
-      "kategorie": [
-        "terenni",
-        "zdravi"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "uzis-181895",
-          "zdroj": "UZIS",
-          "nazev": "Advantis Medical s.r.o.",
-          "poskytovatel": {
-            "nazev": "Advantis Medical s.r.o.",
-            "ico": "24774880"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [
-              "http://www.advantismedical.cz"
-            ],
-            "emaily": [
-              "ivana.mareckova@euc.cz"
-            ],
-            "telefony": [
-              "+420773380738"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "misto-7064861",
       "kodAdresnihoMista": 7064861,
       "adresa": {
@@ -201188,7 +201641,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         },
@@ -201354,7 +201807,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         },
@@ -205526,58 +205979,6 @@
             "telefony": [
               "+420774413374"
             ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "misto-23899204",
-      "kodAdresnihoMista": 23899204,
-      "adresa": {
-        "ulice": "Gočárova třída",
-        "cisloDomovni": null,
-        "cisloOrientacni": "1620/30",
-        "psc": "50002",
-        "obec": "Hradec Králové",
-        "kodObce": "569810",
-        "castObce": null,
-        "okres": "Hradec Králové",
-        "kodOkresu": "CZ0521",
-        "kraj": "Královéhradecký kraj",
-        "kodKraje": "CZ052"
-      },
-      "souradnice": {
-        "lat": 50.2115639,
-        "lng": 15.8180716
-      },
-      "kategorie": [
-        "terenni",
-        "zdravi"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "uzis-178996",
-          "zdroj": "UZIS",
-          "nazev": "SESTŘIČKA.CZ - DOMÁCÍ PÉČE SVITAVSKO s.r.o.",
-          "poskytovatel": {
-            "nazev": "SESTŘIČKA.CZ - DOMÁCÍ PÉČE SVITAVSKO s.r.o.",
-            "ico": "06154093"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [],
-            "emaily": [
-              "smeralova@seznam.cz"
-            ],
-            "telefony": []
           }
         }
       ]
@@ -210878,60 +211279,6 @@
       ]
     },
     {
-      "id": "misto-13917242",
-      "kodAdresnihoMista": 13917242,
-      "adresa": {
-        "ulice": "Nádražní",
-        "cisloDomovni": null,
-        "cisloOrientacni": "238/7",
-        "psc": "68201",
-        "obec": "Vyškov",
-        "kodObce": "592889",
-        "castObce": null,
-        "okres": "Vyškov",
-        "kodOkresu": "CZ0646",
-        "kraj": "Jihomoravský kraj",
-        "kodKraje": "CZ064"
-      },
-      "souradnice": {
-        "lat": 49.2773065,
-        "lng": 16.9952978
-      },
-      "kategorie": [
-        "terenni",
-        "zdravi"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "uzis-173229",
-          "zdroj": "UZIS",
-          "nazev": "Domácí péče Včelka Brno s.r.o.",
-          "poskytovatel": {
-            "nazev": "Domácí péče Včelka Brno s.r.o.",
-            "ico": "14178290"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [
-              "http://www.pecevcelka.cz"
-            ],
-            "emaily": [],
-            "telefony": [
-              "+420601152011"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "misto-15239241",
       "kodAdresnihoMista": 15239241,
       "adresa": {
@@ -212743,8 +213090,9 @@
             "kod": "350",
             "nazev": "Domácí zdravotní péče"
           },
-          "oborPece": "Všeobecná sestra",
+          "oborPece": "paliativní medicína",
           "oboryPece": [
+            "paliativní medicína",
             "Všeobecná sestra"
           ],
           "kontakt": {
@@ -213670,7 +214018,7 @@
           "zdroj": "UZIS",
           "nazev": "LCC domácí péče, s.r.o.",
           "poskytovatel": {
-            "nazev": "LCC domácí péče, s.r.o.",
+            "nazev": "PROMEDICUS KH s.r.o.",
             "ico": "27628418"
           },
           "druhSluzby": {
@@ -213797,7 +214145,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -213851,7 +214199,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -214285,7 +214633,7 @@
               "http://www.fchltm.cz"
             ],
             "emaily": [
-              "ds@fchltm.charita.cz"
+              "info@litomerice.charita.cz"
             ],
             "telefony": [
               "+420417770013"
@@ -215545,62 +215893,6 @@
       ]
     },
     {
-      "id": "misto-21171815",
-      "kodAdresnihoMista": 21171815,
-      "adresa": {
-        "ulice": "Pod Hroby",
-        "cisloDomovni": null,
-        "cisloOrientacni": "271",
-        "psc": "28002",
-        "obec": "Kolín",
-        "kodObce": "533165",
-        "castObce": null,
-        "okres": "Kolín",
-        "kodOkresu": "CZ0204",
-        "kraj": "Středočeský kraj",
-        "kodKraje": "CZ020"
-      },
-      "souradnice": {
-        "lat": 50.0242563,
-        "lng": 15.2143926
-      },
-      "kategorie": [
-        "terenni",
-        "zdravi"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "uzis-137477",
-          "zdroj": "UZIS",
-          "nazev": "PROMEDICUS Kolín s.r.o.",
-          "poskytovatel": {
-            "nazev": "PROMEDICUS Kolín s.r.o.",
-            "ico": "08189820"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [
-              "http://www.promedicus24.cz"
-            ],
-            "emaily": [
-              "info@promedicus24.cz"
-            ],
-            "telefony": [
-              "+420800030303"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "misto-79924158",
       "kodAdresnihoMista": 79924158,
       "adresa": {
@@ -216074,7 +216366,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -216137,60 +216429,105 @@
       ]
     },
     {
-      "id": "misto-6392121",
-      "kodAdresnihoMista": 6392121,
+      "id": "misto-17673577",
+      "kodAdresnihoMista": 17673577,
       "adresa": {
-        "ulice": "V Lesoparku",
+        "ulice": "Mnichská",
         "cisloDomovni": null,
-        "cisloOrientacni": "81",
-        "psc": "25226",
-        "obec": "Třebotov",
-        "kodObce": "539759",
+        "cisloOrientacni": "213",
+        "psc": "38411",
+        "obec": "Netolice",
+        "kodObce": "550442",
         "castObce": null,
-        "okres": "Praha-západ",
-        "kodOkresu": "CZ020A",
-        "kraj": "Středočeský kraj",
-        "kodKraje": "CZ020"
+        "okres": "Prachatice",
+        "kodOkresu": "CZ0315",
+        "kraj": "Jihočeský kraj",
+        "kodKraje": "CZ031"
       },
       "souradnice": {
-        "lat": 49.9704228,
-        "lng": 14.2940063
+        "lat": 49.0484807,
+        "lng": 14.1964713
       },
       "kategorie": [
+        "terenni",
         "zdravi"
       ],
       "poskytujeZdravotniPeci": false,
       "sluzby": [
         {
-          "id": "uzis-136031",
+          "id": "uzis-135982",
           "zdroj": "UZIS",
-          "nazev": "Filimed s.r.o., Nemocnice Třebotov",
+          "nazev": "Radka Jedličková",
           "poskytovatel": {
-            "nazev": "Filimed s.r.o.",
-            "ico": "07628196"
+            "nazev": "Radka Jedličková",
+            "ico": "03126901"
           },
           "druhSluzby": {
-            "kod": "105",
-            "nazev": "Nemocnice následné péče"
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
           },
-          "oborPece": "Fyzioterapeut",
+          "oborPece": "Všeobecná sestra",
           "oboryPece": [
-            "Fyzioterapeut",
-            "geriatrie",
-            "Nutriční terapeut",
-            "vnitřní lékařství",
             "Všeobecná sestra"
           ],
           "kontakt": {
-            "weby": [
-              "http://nemocnice-trebotov.cz"
-            ],
+            "weby": [],
             "emaily": [
-              "katerina.cihakova@nemocnice-trebotov.cz"
+              "info@bonumfinem.cz"
             ],
-            "telefony": [
-              "+420739544134"
-            ]
+            "telefony": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-866431",
+      "kodAdresnihoMista": 866431,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": null,
+        "cisloOrientacni": "10",
+        "psc": "38411",
+        "obec": "Strunkovice nad Blanicí",
+        "kodObce": "550540",
+        "castObce": null,
+        "okres": "Prachatice",
+        "kodOkresu": "CZ0315",
+        "kraj": "Jihočeský kraj",
+        "kodKraje": "CZ031"
+      },
+      "souradnice": {
+        "lat": 49.0763581,
+        "lng": 14.1322039
+      },
+      "kategorie": [
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "uzis-135981",
+          "zdroj": "UZIS",
+          "nazev": "Radka Jedličková",
+          "poskytovatel": {
+            "nazev": "Radka Jedličková",
+            "ico": "03126901"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "info@bonumfinem.cz"
+            ],
+            "telefony": []
           }
         }
       ]
@@ -216223,7 +216560,7 @@
         {
           "id": "uzis-135915",
           "zdroj": "UZIS",
-          "nazev": "Lázně Teplice nad Bečvou a.s.,  OLÚ pro kardiorehabilitaci",
+          "nazev": "Lázně Teplice nad Bečvou a.s., OLÚ pro kardiorehabilitaci",
           "poskytovatel": {
             "nazev": "Lázně Teplice nad Bečvou a.s.",
             "ico": "45192570"
@@ -217101,7 +217438,7 @@
           "zdroj": "UZIS",
           "nazev": "LCC domácí péče, s.r.o.",
           "poskytovatel": {
-            "nazev": "LCC domácí péče, s.r.o.",
+            "nazev": "PROMEDICUS KH s.r.o.",
             "ico": "27628418"
           },
           "druhSluzby": {
@@ -217342,7 +217679,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -217563,7 +217900,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -217617,7 +217954,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -218174,7 +218511,7 @@
         {
           "id": "uzis-132567",
           "zdroj": "UZIS",
-          "nazev": "Státní léčebné lázně Janské Lázně, státní podnik, OLÚ ",
+          "nazev": "Státní léčebné lázně Janské Lázně, státní podnik, OLÚ",
           "poskytovatel": {
             "nazev": "Státní léčebné lázně Janské Lázně, státní podnik",
             "ico": "00024007"
@@ -218446,9 +218783,9 @@
         {
           "id": "uzis-131840",
           "zdroj": "UZIS",
-          "nazev": "LCC domácí péče, s.r.o.",
+          "nazev": "PROMEDICUS KH s.r.o.",
           "poskytovatel": {
-            "nazev": "LCC domácí péče, s.r.o.",
+            "nazev": "PROMEDICUS KH s.r.o.",
             "ico": "27628418"
           },
           "druhSluzby": {
@@ -222325,7 +222662,7 @@
         {
           "id": "uzis-106301",
           "zdroj": "UZIS",
-          "nazev": "Městská nemocnice Ostrava,  příspěvková organizace, Léčebna pro dlouhodobě nemocné",
+          "nazev": "Městská nemocnice Ostrava, příspěvková organizace, Léčebna pro dlouhodobě nemocné",
           "poskytovatel": {
             "nazev": "Městská nemocnice Ostrava, příspěvková organizace",
             "ico": "00635162"
@@ -225236,7 +225573,7 @@
             ],
             "emaily": [],
             "telefony": [
-              "+420601152011"
+              "+420773380738"
             ]
           }
         }
@@ -225829,7 +226166,7 @@
         {
           "id": "uzis-62877",
           "zdroj": "UZIS",
-          "nazev": "SKP-CENTRUM, o.p.s. ",
+          "nazev": "SKP-CENTRUM, o.p.s.",
           "poskytovatel": {
             "nazev": "SKP-CENTRUM, o. p. s.",
             "ico": "27534804"
@@ -229498,7 +229835,7 @@
         {
           "id": "uzis-54000",
           "zdroj": "UZIS",
-          "nazev": "GARC Kladno s.r.o., Geriatrické a Rehabilitační Centrum ",
+          "nazev": "GARC Kladno s.r.o., Geriatrické a Rehabilitační Centrum",
           "poskytovatel": {
             "nazev": "GARC Kladno s.r.o.",
             "ico": "27371794"
@@ -229671,7 +230008,7 @@
         {
           "id": "uzis-53387",
           "zdroj": "UZIS",
-          "nazev": "Moravskoslezská nemocnice Krnov, p.o.  Léčebna pro dlouhodobě nemocné, pracoviště Dvorce",
+          "nazev": "Moravskoslezská nemocnice Krnov, p.o. Léčebna pro dlouhodobě nemocné, pracoviště Dvorce",
           "poskytovatel": {
             "nazev": "Moravskoslezská nemocnice Krnov, příspěvková organizace",
             "ico": "00844641"
@@ -230231,7 +230568,7 @@
         {
           "id": "uzis-52007",
           "zdroj": "UZIS",
-          "nazev": "AHC Rehabilitační centrum Meziboří s.r.o., odborný rehabilitační ústav ",
+          "nazev": "AHC Rehabilitační centrum Meziboří s.r.o., odborný rehabilitační ústav",
           "poskytovatel": {
             "nazev": "AHC Rehabilitační centrum Meziboří s.r.o.",
             "ico": "47283661"
@@ -231027,7 +231364,7 @@
         {
           "id": "uzis-49844",
           "zdroj": "UZIS",
-          "nazev": "RHG spol. s r.o., Nemocnice s poliklinikou v Kralupech nad Vltavou ",
+          "nazev": "RHG spol. s r.o., Nemocnice s poliklinikou v Kralupech nad Vltavou",
           "poskytovatel": {
             "nazev": "RHG spol. s r.o.",
             "ico": "61852287"
@@ -231975,7 +232312,7 @@
         {
           "id": "uzis-46940",
           "zdroj": "UZIS",
-          "nazev": "Sanus Brno ",
+          "nazev": "Sanus Brno",
           "poskytovatel": {
             "nazev": "Sanus Brno, z. s.",
             "ico": "26537231"
@@ -233222,7 +233559,7 @@
         {
           "id": "uzis-35177",
           "zdroj": "UZIS",
-          "nazev": "Hana Hornátová  - domácí zdravotní péče",
+          "nazev": "Hana Hornátová - domácí zdravotní péče",
           "poskytovatel": {
             "nazev": "Hana Hornátová - HOME CARE",
             "ico": "60093625"
@@ -234204,7 +234541,7 @@
         {
           "id": "uzis-13640",
           "zdroj": "UZIS",
-          "nazev": "Léčebna dlouhodobě nemocných ",
+          "nazev": "Léčebna dlouhodobě nemocných",
           "poskytovatel": {
             "nazev": "Léčebna dlouhodobě nemocných",
             "ico": "45243956"

@@ -17072,7 +17072,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 15
+                  "pocet": 16
                 }
               ]
             },
@@ -17227,7 +17227,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 15
+                  "pocet": 16
                 }
               ]
             },
@@ -36871,7 +36871,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 48
+                  "pocet": 5
                 }
               ]
             },
@@ -36881,7 +36881,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 4
+                  "pocet": 1
                 }
               ]
             }
@@ -61352,8 +61352,8 @@
         "kodKraje": "CZ063"
       },
       "souradnice": {
-        "lat": 49.208087,
-        "lng": 16.1546187
+        "lat": 49.2079878,
+        "lng": 16.1546422
       },
       "kategorie": [
         "domovy"
@@ -155327,8 +155327,8 @@
         "kodKraje": "CZ020"
       },
       "souradnice": {
-        "lat": 49.6873209,
-        "lng": 14.9362249
+        "lat": 49.6872669,
+        "lng": 14.9363259
       },
       "kategorie": [],
       "poskytujeZdravotniPeci": false,

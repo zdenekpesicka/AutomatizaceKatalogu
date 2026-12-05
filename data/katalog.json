@@ -17121,7 +17121,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 11
+                  "pocet": 13
                 }
               ]
             }
@@ -17276,7 +17276,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 11
+                  "pocet": 13
                 }
               ]
             }

@@ -63402,7 +63402,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 68
+                  "pocet": 50
                 }
               ]
             }
@@ -99558,7 +99558,7 @@
         {
           "id": "mpsv-1806",
           "zdroj": "MPSV",
-          "nazev": "Dům s pečovatelskou službou",
+          "nazev": "Pečovatelská služba obce Vilémov",
           "poskytovatel": {
             "nazev": "Obec Vilémov",
             "ico": "00261769"
@@ -155351,7 +155351,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 13
+                  "pocet": 16
                 }
               ]
             }
@@ -155415,7 +155415,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 13
+                  "pocet": 16
                 }
               ]
             }
@@ -196695,7 +196695,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 40
+                  "pocet": 30
                 }
               ]
             }

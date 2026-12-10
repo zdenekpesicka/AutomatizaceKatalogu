@@ -136422,6 +136422,201 @@
       ]
     },
     {
+      "id": "misto-3231763",
+      "kodAdresnihoMista": 3231763,
+      "adresa": {
+        "ulice": "Holvekova",
+        "cisloDomovni": 534,
+        "cisloOrientacni": "37",
+        "psc": "71800",
+        "obec": "Ostrava",
+        "kodObce": "554821",
+        "castObce": "Kunčičky",
+        "okres": "Ostrava-město",
+        "kodOkresu": "CZ0806",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": 49.8081715,
+        "lng": 18.2982305
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-2780",
+          "zdroj": "MPSV",
+          "nazev": "Armáda spásy, Domov Přístav Ostrava - Kunčičky",
+          "poskytovatel": {
+            "nazev": "Armáda spásy v České republice, z.s.",
+            "ico": "40613411"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/14",
+            "nazev": "domovy se zvláštním režimem"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 85
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.armadaspasy.cz"
+            ],
+            "emaily": [
+              "pristav@armadaspasy.cz"
+            ],
+            "telefony": [
+              "773 770 123"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-3231917",
+      "kodAdresnihoMista": 3231917,
+      "adresa": {
+        "ulice": "Holvekova",
+        "cisloDomovni": 611,
+        "cisloOrientacni": "38b",
+        "psc": "71800",
+        "obec": "Ostrava",
+        "kodObce": "554821",
+        "castObce": "Kunčičky",
+        "okres": "Ostrava-město",
+        "kodOkresu": "CZ0806",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": 49.8085267,
+        "lng": 18.2974076
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": true,
+      "sluzby": [
+        {
+          "id": "mpsv-2780",
+          "zdroj": "MPSV",
+          "nazev": "Armáda spásy, Domov Přístav Ostrava - Kunčičky",
+          "poskytovatel": {
+            "nazev": "Armáda spásy v České republice, z.s.",
+            "ico": "40613411"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/14",
+            "nazev": "domovy se zvláštním režimem"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 85
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.armadaspasy.cz"
+            ],
+            "emaily": [
+              "pristav@armadaspasy.cz"
+            ],
+            "telefony": [
+              "773 770 123"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-30030536",
+      "kodAdresnihoMista": 30030536,
+      "adresa": {
+        "ulice": "Holvekova",
+        "cisloDomovni": 612,
+        "cisloOrientacni": "38a",
+        "psc": "71800",
+        "obec": "Ostrava",
+        "kodObce": "554821",
+        "castObce": "Kunčičky",
+        "okres": "Ostrava-město",
+        "kodOkresu": "CZ0806",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": 49.8084362,
+        "lng": 18.2977505
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": true,
+      "sluzby": [
+        {
+          "id": "mpsv-2780",
+          "zdroj": "MPSV",
+          "nazev": "Armáda spásy, Domov Přístav Ostrava - Kunčičky",
+          "poskytovatel": {
+            "nazev": "Armáda spásy v České republice, z.s.",
+            "ico": "40613411"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/14",
+            "nazev": "domovy se zvláštním režimem"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 85
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.armadaspasy.cz"
+            ],
+            "emaily": [
+              "pristav@armadaspasy.cz"
+            ],
+            "telefony": [
+              "773 770 123"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-3300668",
       "kodAdresnihoMista": 3300668,
       "adresa": {
@@ -136750,7 +136945,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 32
+                  "pocet": 34
                 }
               ]
             }
@@ -171498,6 +171693,72 @@
           "id": "mpsv-5194",
           "zdroj": "MPSV",
           "nazev": "Pečovatelská služba Petrklíč - zázemí pro Pardubice a okolí",
+          "poskytovatel": {
+            "nazev": "Komunitní centrum Petrklíč, z.s.",
+            "ico": "03776395"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 36
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2015-04-16",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.petrklice.cz/pecovatelska-sluzba/"
+            ],
+            "emaily": [
+              "zajemci@petrklice.cz"
+            ],
+            "telefony": [
+              "725 512 319"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-24764825",
+      "kodAdresnihoMista": 24764825,
+      "adresa": {
+        "ulice": "Smetanova",
+        "cisloDomovni": 1445,
+        "cisloOrientacni": null,
+        "psc": "56002",
+        "obec": "Česká Třebová",
+        "kodObce": "580031",
+        "castObce": "Česká Třebová",
+        "okres": "Ústí nad Orlicí",
+        "kodOkresu": "CZ0534",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 49.9017473,
+        "lng": 16.4434986
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-5194",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba Petrklíč - zázemí pro Českou Třebovou a okolí",
           "poskytovatel": {
             "nazev": "Komunitní centrum Petrklíč, z.s.",
             "ico": "03776395"

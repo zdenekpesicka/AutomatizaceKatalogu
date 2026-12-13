@@ -1,6 +1,6 @@
 {
   "verzeSchematu": "1.4.0",
-  "hashKatalogu": "b9c256c3b6034fe9a09964801bac1fec49df86623e3537c7bd911520a0245f13",
+  "hashKatalogu": "9c6276247e9c93cdff07ad90077e21955d612895c51b8a242ab0897bd33a1d3d",
   "pocetMist": 2950,
   "pocetSluzeb": 4048,
   "pocetMistPodleKategorie": {
@@ -15,7 +15,7 @@
   "pocetMistSPoskytovanimZdravotniPece": 455,
   "pocetMistBezSouradnic": 114,
   "datumZdrojovychDat": {
-    "mpsv": "2026-12-10",
+    "mpsv": "2026-12-12",
     "uzis": "2026-12-01",
     "ruian": "2026-11-30"
   }

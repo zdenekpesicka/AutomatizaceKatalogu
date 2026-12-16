@@ -1,13 +1,13 @@
 {
   "verzeSchematu": "1.4.0",
-  "hashKatalogu": "9c6276247e9c93cdff07ad90077e21955d612895c51b8a242ab0897bd33a1d3d",
-  "pocetMist": 2950,
-  "pocetSluzeb": 4048,
+  "hashKatalogu": "ca046c6cfa4ac11595734bf2f0b6bcc5f55149faab378d2f481bc0d9478a0aee",
+  "pocetMist": 2951,
+  "pocetSluzeb": 4050,
   "pocetMistPodleKategorie": {
     "bezpeci": 35,
     "domovy": 821,
-    "pecovatelske": 1335,
-    "poradenstvi": 378,
+    "pecovatelske": 1336,
+    "poradenstvi": 380,
     "terenni": 1843,
     "zdravi": 910
   },
@@ -15,7 +15,7 @@
   "pocetMistSPoskytovanimZdravotniPece": 455,
   "pocetMistBezSouradnic": 114,
   "datumZdrojovychDat": {
-    "mpsv": "2026-12-12",
+    "mpsv": "2026-12-14",
     "uzis": "2026-12-01",
     "ruian": "2026-11-30"
   }

@@ -75134,6 +75134,7 @@
       },
       "kategorie": [
         "pecovatelske",
+        "poradenstvi",
         "terenni"
       ],
       "poskytujeZdravotniPeci": false,
@@ -75188,6 +75189,54 @@
               "778 483 253",
               "778 483 254",
               "724 973 411"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7717",
+          "zdroj": "MPSV",
+          "nazev": "Poradna PCP7",
+          "poskytovatel": {
+            "nazev": "Pečovatelské centrum Praha 7",
+            "ico": "70890307"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/1",
+            "nazev": "odborné sociální poradenství"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2026-12-15",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "pecovatelskecentrum.cz"
+            ],
+            "emaily": [
+              "sekretariat@pcp7.cz"
+            ],
+            "telefony": [
+              "724 937 411"
             ]
           }
         }
@@ -198475,6 +198524,72 @@
             ],
             "telefony": [
               "739 900 897"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-21728399",
+      "kodAdresnihoMista": 21728399,
+      "adresa": {
+        "ulice": "Vyšehradská",
+        "cisloDomovni": 320,
+        "cisloOrientacni": "49",
+        "psc": "12800",
+        "obec": "Praha",
+        "kodObce": "554782",
+        "castObce": "Nové Město",
+        "okres": null,
+        "kodOkresu": null,
+        "kraj": "Hlavní město Praha",
+        "kodKraje": "CZ010"
+      },
+      "souradnice": {
+        "lat": 50.0720455,
+        "lng": 14.4178682
+      },
+      "kategorie": [
+        "pecovatelske",
+        "poradenstvi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7718",
+          "zdroj": "MPSV",
+          "nazev": "Poradna pro rodinu a mezilidské vztahy Mikuláš",
+          "poskytovatel": {
+            "nazev": "Mikuláš 365, o.p.s.",
+            "ico": "27364593"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/1",
+            "nazev": "odborné sociální poradenství"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2026-12-15",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.mikulasops.cz"
+            ],
+            "emaily": [
+              "eva.flossmannova@mikulasops.cz"
+            ],
+            "telefony": [
+              "774226657"
             ]
           }
         }

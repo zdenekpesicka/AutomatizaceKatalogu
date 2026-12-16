@@ -1,9 +1,10 @@
 {
   "verzeSchematu": "1.4.0",
-  "pridano": [],
+  "pridano": [
+    "misto-21728399"
+  ],
   "zmeneno": [
-    "misto-13313061",
-    "misto-24182940"
+    "misto-22311190"
   ],
   "odebrano": []
 }

@@ -47698,7 +47698,7 @@
             ],
             "telefony": [
               "383 422 653",
-              "775 196 343"
+              "773 497 591"
             ]
           }
         }
@@ -70981,7 +70981,6 @@
               "chps.uo@uo.hk.caritas.cz"
             ],
             "telefony": [
-              "465 522 375",
               "731 402 341"
             ]
           }
@@ -140896,7 +140895,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 12
+                  "pocet": 4
                 }
               ]
             }
@@ -166459,7 +166458,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 54
+                  "pocet": 35
                 }
               ]
             }
@@ -166524,7 +166523,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 54
+                  "pocet": 35
                 }
               ]
             }

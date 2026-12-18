@@ -39503,7 +39503,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         }
@@ -39620,7 +39626,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         },
@@ -39812,7 +39824,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         },
@@ -39887,7 +39905,7 @@
         {
           "id": "mpsv-5042",
           "zdroj": "MPSV",
-          "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
+          "nazev": "Poradna Vysočina pečuje",
           "poskytovatel": {
             "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
             "ico": "75002779"
@@ -39930,7 +39948,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         },
@@ -39993,7 +40017,7 @@
         {
           "id": "mpsv-5042",
           "zdroj": "MPSV",
-          "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
+          "nazev": "Poradna Vysočina pečuje",
           "poskytovatel": {
             "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
             "ico": "75002779"
@@ -40036,18 +40060,24 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         }
       ]
     },
     {
-      "id": "misto-20128231",
-      "kodAdresnihoMista": 20128231,
+      "id": "misto-20136595",
+      "kodAdresnihoMista": 20136595,
       "adresa": {
-        "ulice": "Příkopy",
-        "cisloDomovni": 209,
+        "ulice": "Křemešnická",
+        "cisloDomovni": 814,
         "cisloOrientacni": null,
         "psc": "39301",
         "obec": "Pelhřimov",
@@ -40059,8 +40089,8 @@
         "kodKraje": "CZ063"
       },
       "souradnice": {
-        "lat": 49.431231,
-        "lng": 15.2260709
+        "lat": 49.4280829,
+        "lng": 15.2254969
       },
       "kategorie": [
         "pecovatelske",
@@ -40071,7 +40101,7 @@
         {
           "id": "mpsv-5042",
           "zdroj": "MPSV",
-          "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
+          "nazev": "Poradna Vysočina pečuje",
           "poskytovatel": {
             "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
             "ico": "75002779"
@@ -40114,7 +40144,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         }
@@ -40149,7 +40185,7 @@
         {
           "id": "mpsv-5042",
           "zdroj": "MPSV",
-          "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
+          "nazev": "Poradna Vysočina pečuje",
           "poskytovatel": {
             "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
             "ico": "75002779"
@@ -40192,7 +40228,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         }
@@ -40227,7 +40269,7 @@
         {
           "id": "mpsv-5042",
           "zdroj": "MPSV",
-          "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
+          "nazev": "Poradna Vysočina pečuje",
           "poskytovatel": {
             "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
             "ico": "75002779"
@@ -40270,7 +40312,13 @@
             ],
             "telefony": [
               "561 111 323",
-              "73406410644"
+              "704 984 762",
+              "728 241 078",
+              "605 353 612",
+              "733 629 018",
+              "770 636 873",
+              "733 255 149",
+              "732 880 824"
             ]
           }
         }
@@ -96037,7 +96085,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 3
+                  "pocet": 4
                 }
               ]
             },
@@ -151267,7 +151315,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 7
+                  "pocet": 8
                 }
               ]
             },
@@ -176335,7 +176383,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 6
+                  "pocet": 7
                 }
               ]
             }
@@ -183296,10 +183344,10 @@
             ],
             "emaily": [
               "info@ahc.cz",
-              "radka.cecilova@ahc.cz"
+              "anna.hlavnickova@ahc.cz"
             ],
             "telefony": [
-              "722 964 331"
+              "775 182 385"
             ]
           }
         }
@@ -198377,7 +198425,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 30
+                  "pocet": 50
                 }
               ]
             }
@@ -198589,6 +198637,71 @@
             ],
             "telefony": [
               "774226657"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-26151057",
+      "kodAdresnihoMista": 26151057,
+      "adresa": {
+        "ulice": "K Vyrlovce",
+        "cisloDomovni": 143,
+        "cisloOrientacni": null,
+        "psc": "25241",
+        "obec": "Dolní Břežany",
+        "kodObce": "539210",
+        "castObce": "Zálepy",
+        "okres": "Praha-západ",
+        "kodOkresu": "CZ020A",
+        "kraj": "Středočeský kraj",
+        "kodKraje": "CZ020"
+      },
+      "souradnice": {
+        "lat": 49.9505012,
+        "lng": 14.4036468
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7723",
+          "zdroj": "MPSV",
+          "nazev": "Senlife Dolní Břežany s.r.o.",
+          "poskytovatel": {
+            "nazev": "Senlife Dolní Břežany s.r.o.",
+            "ico": "19957858"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/13",
+            "nazev": "domovy pro seniory"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 25
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2026-11-30",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.senlife.cz"
+            ],
+            "emaily": [
+              "lukas.drasta@senlife.cz"
+            ],
+            "telefony": [
+              "703 644 620"
             ]
           }
         }

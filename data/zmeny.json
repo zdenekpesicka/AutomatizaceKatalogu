@@ -1,24 +1,13 @@
 {
   "verzeSchematu": "1.4.0",
-  "pridano": [
-    "misto-20136595",
-    "misto-26151057"
-  ],
+  "pridano": [],
   "zmeneno": [
-    "misto-11959193",
-    "misto-12343781",
-    "misto-12353574",
-    "misto-13799673",
-    "misto-18775489",
-    "misto-24516759",
-    "misto-3408493",
-    "misto-7019858",
-    "misto-79991317",
-    "misto-80070276",
-    "misto-9613391",
-    "misto-bezadresy-7682-4a90420f"
+    "misto-17556830",
+    "misto-6011551",
+    "misto-6011624",
+    "misto-6016880",
+    "misto-6019099",
+    "misto-6020321"
   ],
-  "odebrano": [
-    "misto-20128231"
-  ]
+  "odebrano": []
 }

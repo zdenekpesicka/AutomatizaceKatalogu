@@ -38214,7 +38214,7 @@
               "http://www.zbb.cz"
             ],
             "emaily": [
-              "dana.chaloupkova@zbb.cz"
+              "simona.junkova@zbb.cz"
             ],
             "telefony": [
               "602 393 368"
@@ -48232,16 +48232,6 @@
           },
           "formy": [
             {
-              "forma": "amb",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 5
-                }
-              ]
-            },
-            {
               "forma": "pob",
               "kapacitaRegistrovana": [
                 {
@@ -48469,16 +48459,6 @@
           },
           "formy": [
             {
-              "forma": "amb",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 5
-                }
-              ]
-            },
-            {
               "forma": "pob",
               "kapacitaRegistrovana": [
                 {
@@ -48543,16 +48523,6 @@
             "nazev": "odlehčovací služby"
           },
           "formy": [
-            {
-              "forma": "amb",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 5
-                }
-              ]
-            },
             {
               "forma": "pob",
               "kapacitaRegistrovana": [
@@ -48619,16 +48589,6 @@
           },
           "formy": [
             {
-              "forma": "amb",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 5
-                }
-              ]
-            },
-            {
               "forma": "pob",
               "kapacitaRegistrovana": [
                 {
@@ -48693,16 +48653,6 @@
             "nazev": "odlehčovací služby"
           },
           "formy": [
-            {
-              "forma": "amb",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 5
-                }
-              ]
-            },
             {
               "forma": "pob",
               "kapacitaRegistrovana": [

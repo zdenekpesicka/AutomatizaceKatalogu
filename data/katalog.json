@@ -178,7 +178,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 5
+                  "pocet": 6
                 }
               ]
             }
@@ -216,7 +216,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 12
+                  "pocet": 13
                 }
               ]
             }
@@ -376,7 +376,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 12
+                  "pocet": 13
                 }
               ]
             }
@@ -90815,7 +90815,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 7
+                  "pocet": 9
                 }
               ]
             }
@@ -97757,7 +97757,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -97841,7 +97841,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -97973,7 +97973,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98057,7 +98057,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98143,7 +98143,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98337,7 +98337,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98421,7 +98421,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98507,7 +98507,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98733,7 +98733,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -98818,7 +98818,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 9
+                  "pocet": 11
                 }
               ]
             },
@@ -195310,7 +195310,7 @@
                 {
                   "typ": "luzka",
                   "typNazev": "Počet lůžek",
-                  "pocet": 104
+                  "pocet": 62
                 }
               ]
             }

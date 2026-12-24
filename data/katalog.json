@@ -38220,6 +38220,109 @@
               "602 393 368"
             ]
           }
+        },
+        {
+          "id": "mpsv-3508",
+          "zdroj": "MPSV",
+          "nazev": "Život bez bariér, z.ú., Nová Paka, Denní stacionář",
+          "poskytovatel": {
+            "nazev": "Život bez bariér, z.ú.",
+            "ico": "26652561"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 46
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2009-04-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.zbb.cz"
+            ],
+            "emaily": [
+              "bohumila.bejrova@zbb.cz"
+            ],
+            "telefony": [
+              "493 523 711",
+              "727 952 639"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-17556872",
+      "kodAdresnihoMista": 17556872,
+      "adresa": {
+        "ulice": "Opolského",
+        "cisloDomovni": 148,
+        "cisloOrientacni": null,
+        "psc": "50901",
+        "obec": "Nová Paka",
+        "kodObce": "573248",
+        "castObce": "Nová Paka",
+        "okres": "Jičín",
+        "kodOkresu": "CZ0522",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.4977613,
+        "lng": 15.5144884
+      },
+      "kategorie": [],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-3508",
+          "zdroj": "MPSV",
+          "nazev": "Život bez bariér, z.ú., Nová Paka, Denní stacionář",
+          "poskytovatel": {
+            "nazev": "Život bez bariér, z.ú.",
+            "ico": "26652561"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 46
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2009-04-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.zbb.cz"
+            ],
+            "emaily": [
+              "bohumila.bejrova@zbb.cz"
+            ],
+            "telefony": [
+              "493 523 711",
+              "727 952 639"
+            ]
+          }
         }
       ]
     },

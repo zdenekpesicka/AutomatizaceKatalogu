@@ -21902,45 +21902,7 @@
                 {
                   "typ": "klient",
                   "typNazev": "Počet klientů",
-                  "pocet": 20
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2007-01-01",
-          "datumPoskytovaniDo": null,
-          "kontakt": {
-            "weby": [
-              "www.css-kyjov.cz"
-            ],
-            "emaily": [
-              "info@css-kyjov.cz"
-            ],
-            "telefony": [
-              "518612260"
-            ]
-          }
-        },
-        {
-          "id": "mpsv-345",
-          "zdroj": "MPSV",
-          "nazev": "Centrum sociálních služeb Kyjov, příspěvková organizace města Kyjova",
-          "poskytovatel": {
-            "nazev": "Centrum sociálních služeb Kyjov, příspěvková organizace města Kyjova",
-            "ico": "61392979"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/3",
-            "nazev": "osobní asistence"
-          },
-          "formy": [
-            {
-              "forma": "ter",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 3
+                  "pocet": 25
                 }
               ]
             }

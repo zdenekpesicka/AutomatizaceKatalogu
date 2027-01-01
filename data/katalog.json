@@ -12502,6 +12502,45 @@
               "313 517 029"
             ]
           }
+        },
+        {
+          "id": "mpsv-7634",
+          "zdroj": "MPSV",
+          "nazev": "Denní stacionář Pečovatelské služby Rakovník",
+          "poskytovatel": {
+            "nazev": "Pečovatelská služba Rakovník",
+            "ico": "47012790"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 18
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.psrakovnik.cz"
+            ],
+            "emaily": [
+              "luftnerova@psrakovnik.cz"
+            ],
+            "telefony": [
+              "721 721 700",
+              "313 517 029"
+            ]
+          }
         }
       ]
     },
@@ -30113,6 +30152,122 @@
       ]
     },
     {
+      "id": "misto-80154881",
+      "kodAdresnihoMista": 80154881,
+      "adresa": {
+        "ulice": "Pavla Kohna",
+        "cisloDomovni": 1451,
+        "cisloOrientacni": null,
+        "psc": "67401",
+        "obec": "Třebíč",
+        "kodObce": "590266",
+        "castObce": "Horka-Domky",
+        "okres": "Třebíč",
+        "kodOkresu": "CZ0634",
+        "kraj": "Kraj Vysočina",
+        "kodKraje": "CZ063"
+      },
+      "souradnice": {
+        "lat": null,
+        "lng": null
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-1440",
+          "zdroj": "MPSV",
+          "nazev": "Osobní asistence Třebíč",
+          "poskytovatel": {
+            "nazev": "Diecézní charita Brno",
+            "ico": "44990260"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/3",
+            "nazev": "osobní asistence"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 16
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.trebic.charita.cz"
+            ],
+            "emaily": [
+              "helena.pavelkova@trebic.charita.cz"
+            ],
+            "telefony": [
+              "776 106 782",
+              "604 707 395"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-1441",
+          "zdroj": "MPSV",
+          "nazev": "Charitní pečovatelská služba Třebíč",
+          "poskytovatel": {
+            "nazev": "Diecézní charita Brno",
+            "ico": "44990260"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 18
+                }
+              ]
+            },
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 3
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.trebic.charita.cz"
+            ],
+            "emaily": [
+              "helena.pavelkova@trebic.charita.cz"
+            ],
+            "telefony": [
+              "776 106 782",
+              "733 691 520"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-18751059",
       "kodAdresnihoMista": 18751059,
       "adresa": {
@@ -38785,6 +38940,10 @@
           "id": "mpsv-5042",
           "zdroj": "MPSV",
           "nazev": "Alzheimer poradna Vysočina",
+          "zarizeni": [
+            "Alzheimer poradna Vysočina",
+            "Poradna Vysočina pečuje"
+          ],
           "poskytovatel": {
             "nazev": "Sociální centrum Kraje Vysočina, příspěvková organizace",
             "ico": "75002779"
@@ -49102,6 +49261,336 @@
       ]
     },
     {
+      "id": "misto-79282741",
+      "kodAdresnihoMista": 79282741,
+      "adresa": {
+        "ulice": "Eimova",
+        "cisloDomovni": 1165,
+        "cisloOrientacni": null,
+        "psc": "57201",
+        "obec": "Polička",
+        "kodObce": "578576",
+        "castObce": "Horní Předměstí",
+        "okres": "Svitavy",
+        "kodOkresu": "CZ0533",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 49.7166412,
+        "lng": 16.2617479
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7720",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba AZASS",
+          "poskytovatel": {
+            "nazev": "Svazek obcí AZASS",
+            "ico": "68208146"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.azass.cz"
+            ],
+            "emaily": [
+              "info@azass.cz"
+            ],
+            "telefony": [
+              "461 722 700"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-18904262",
+      "kodAdresnihoMista": 18904262,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": 31,
+        "cisloOrientacni": null,
+        "psc": "56992",
+        "obec": "Svojanov",
+        "kodObce": "578843",
+        "castObce": "Dolní Lhota",
+        "okres": "Svitavy",
+        "kodOkresu": "CZ0533",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 49.6020543,
+        "lng": 16.4321278
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7720",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba AZASS",
+          "poskytovatel": {
+            "nazev": "Svazek obcí AZASS",
+            "ico": "68208146"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.azass.cz"
+            ],
+            "emaily": [
+              "info@azass.cz"
+            ],
+            "telefony": [
+              "461 722 700"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-79998154",
+      "kodAdresnihoMista": 79998154,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": 212,
+        "cisloOrientacni": null,
+        "psc": "57201",
+        "obec": "Sádek",
+        "kodObce": "578720",
+        "castObce": "Sádek",
+        "okres": "Svitavy",
+        "kodOkresu": "CZ0533",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": null,
+        "lng": null
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7720",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba AZASS",
+          "poskytovatel": {
+            "nazev": "Svazek obcí AZASS",
+            "ico": "68208146"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.azass.cz"
+            ],
+            "emaily": [
+              "info@azass.cz"
+            ],
+            "telefony": [
+              "461 722 700"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-79997509",
+      "kodAdresnihoMista": 79997509,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": 474,
+        "cisloOrientacni": null,
+        "psc": "56971",
+        "obec": "Pomezí",
+        "kodObce": "578584",
+        "castObce": "Pomezí",
+        "okres": "Svitavy",
+        "kodOkresu": "CZ0533",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": null,
+        "lng": null
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7720",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba AZASS",
+          "poskytovatel": {
+            "nazev": "Svazek obcí AZASS",
+            "ico": "68208146"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.azass.cz"
+            ],
+            "emaily": [
+              "info@azass.cz"
+            ],
+            "telefony": [
+              "461 722 700"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-79997643",
+      "kodAdresnihoMista": 79997643,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": 366,
+        "cisloOrientacni": null,
+        "psc": "56982",
+        "obec": "Borová",
+        "kodObce": "577839",
+        "castObce": "Borová",
+        "okres": "Svitavy",
+        "kodOkresu": "CZ0533",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": null,
+        "lng": null
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7720",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba AZASS",
+          "poskytovatel": {
+            "nazev": "Svazek obcí AZASS",
+            "ico": "68208146"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.azass.cz"
+            ],
+            "emaily": [
+              "info@azass.cz"
+            ],
+            "telefony": [
+              "461 722 700"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-25267256",
       "kodAdresnihoMista": 25267256,
       "adresa": {
@@ -49251,12 +49740,51 @@
         "lng": 14.4749575
       },
       "kategorie": [
+        "domovy",
         "pecovatelske",
         "poradenstvi",
         "terenni"
       ],
       "poskytujeZdravotniPeci": false,
       "sluzby": [
+        {
+          "id": "mpsv-785",
+          "zdroj": "MPSV",
+          "nazev": "Domov pro seniory",
+          "poskytovatel": {
+            "nazev": "Centrum sociálních služeb Mělník, příspěvková organizace",
+            "ico": "70824282"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/13",
+            "nazev": "domovy pro seniory"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 181
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2000-04-27",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.cssmelnik.cz"
+            ],
+            "emaily": [
+              "d.pavlikova@ssmm.cz"
+            ],
+            "telefony": [
+              "315 630 040"
+            ]
+          }
+        },
         {
           "id": "mpsv-792",
           "zdroj": "MPSV",
@@ -50709,6 +51237,69 @@
             "telefony": [
               "774 450 633",
               "491 524 808"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-7396201",
+      "kodAdresnihoMista": 7396201,
+      "adresa": {
+        "ulice": "Na Příkopech",
+        "cisloDomovni": 27,
+        "cisloOrientacni": null,
+        "psc": "55001",
+        "obec": "Broumov",
+        "kodObce": "573922",
+        "castObce": "Poříčí",
+        "okres": "Náchod",
+        "kodOkresu": "CZ0523",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.5847403,
+        "lng": 16.3351832
+      },
+      "kategorie": [],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-6978",
+          "zdroj": "MPSV",
+          "nazev": "Centrum denních služeb Stěnava",
+          "poskytovatel": {
+            "nazev": "Centrum sociálních služeb Naděje Broumov",
+            "ico": "48623865"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/9",
+            "nazev": "centra denních služeb"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 20
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2024-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.nadejebroumov.cz"
+            ],
+            "emaily": [
+              "hovorkova@nadejebroumov.cz"
+            ],
+            "telefony": [
+              "734 636 708"
             ]
           }
         }
@@ -56220,6 +56811,44 @@
               "493 571 156"
             ]
           }
+        },
+        {
+          "id": "mpsv-7592",
+          "zdroj": "MPSV",
+          "nazev": "Charita Sobotka - Denní stacionář V ráji",
+          "poskytovatel": {
+            "nazev": "Charita Sobotka",
+            "ico": "44477309"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 10
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "sobotka.charita.cz"
+            ],
+            "emaily": [
+              "och@sobotka.charita.cz"
+            ],
+            "telefony": [
+              "493571156"
+            ]
+          }
         }
       ]
     },
@@ -56283,6 +56912,44 @@
             ],
             "telefony": [
               "493 571 156"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7592",
+          "zdroj": "MPSV",
+          "nazev": "Charita Sobotka - Denní stacionář V ráji",
+          "poskytovatel": {
+            "nazev": "Charita Sobotka",
+            "ico": "44477309"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 10
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "sobotka.charita.cz"
+            ],
+            "emaily": [
+              "och@sobotka.charita.cz"
+            ],
+            "telefony": [
+              "493571156"
             ]
           }
         }
@@ -60023,6 +60690,44 @@
               "733 154 266"
             ]
           }
+        },
+        {
+          "id": "mpsv-7687",
+          "zdroj": "MPSV",
+          "nazev": "Sociální služby Česká Třebová",
+          "poskytovatel": {
+            "nazev": "Sociální služby Česká Třebová",
+            "ico": "70933341"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/14",
+            "nazev": "domovy se zvláštním režimem"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 25
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.ssct.cz"
+            ],
+            "emaily": [
+              "ekonom@socialnisluzbyct.cz"
+            ],
+            "telefony": [
+              "736 518 030"
+            ]
+          }
         }
       ]
     },
@@ -63309,71 +64014,6 @@
                   "typ": "klient",
                   "typNazev": "Počet klientů",
                   "pocet": 710
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2007-01-01",
-          "datumPoskytovaniDo": null,
-          "kontakt": {
-            "weby": [
-              "www.socialnipece.cz"
-            ],
-            "emaily": [
-              "info@socialnipece.cz"
-            ],
-            "telefony": [
-              "720 053 420"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "misto-22189050",
-      "kodAdresnihoMista": 22189050,
-      "adresa": {
-        "ulice": "Wuchterlova",
-        "cisloDomovni": 343,
-        "cisloOrientacni": "1",
-        "psc": "16000",
-        "obec": "Praha",
-        "kodObce": "554782",
-        "castObce": "Dejvice",
-        "okres": null,
-        "kodOkresu": null,
-        "kraj": "Hlavní město Praha",
-        "kodKraje": "CZ010"
-      },
-      "souradnice": {
-        "lat": 50.0974618,
-        "lng": 14.3975762
-      },
-      "kategorie": [
-        "terenni"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "mpsv-1016",
-          "zdroj": "MPSV",
-          "nazev": "Charita Starý Knín - středisko charitních sociálních služeb sv. Vojtěcha, Praha 6",
-          "poskytovatel": {
-            "nazev": "Charita Starý Knín",
-            "ico": "47068531"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/3",
-            "nazev": "osobní asistence"
-          },
-          "formy": [
-            {
-              "forma": "ter",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "klient",
-                  "typNazev": "Počet klientů",
-                  "pocet": 310
                 }
               ]
             }
@@ -68936,7 +69576,8 @@
       },
       "kategorie": [
         "pecovatelske",
-        "poradenstvi"
+        "poradenstvi",
+        "terenni"
       ],
       "poskytujeZdravotniPeci": false,
       "sluzby": [
@@ -68996,6 +69637,44 @@
               "734 281 415",
               "731 420 344",
               "731 402 331"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-1139",
+          "zdroj": "MPSV",
+          "nazev": "Charitní pečovatelská služba",
+          "poskytovatel": {
+            "nazev": "Oblastní charita Ústí nad Orlicí",
+            "ico": "44468920"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 11
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.uo.charita.cz"
+            ],
+            "emaily": [
+              "chps.uo@uo.hk.caritas.cz"
+            ],
+            "telefony": [
+              "731 402 341"
             ]
           }
         }
@@ -74178,6 +74857,113 @@
       ]
     },
     {
+      "id": "misto-4429257",
+      "kodAdresnihoMista": 4429257,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": 33,
+        "cisloOrientacni": null,
+        "psc": "74784",
+        "obec": "Moravice",
+        "kodObce": "569097",
+        "castObce": "Moravice",
+        "okres": "Opava",
+        "kodOkresu": "CZ0805",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": 49.8583614,
+        "lng": 17.720822
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7697",
+          "zdroj": "MPSV",
+          "nazev": "Chráněné bydlení Moravice",
+          "poskytovatel": {
+            "nazev": "Domov Vítkov, příspěvková organizace",
+            "ico": "71196951"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/15",
+            "nazev": "chráněné bydlení"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 12
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.domov-vitkov.cz"
+            ],
+            "emaily": [
+              "reditel@domov-vitkov.cz"
+            ],
+            "telefony": [
+              "705 541 901"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-4667",
+          "zdroj": "MPSV",
+          "nazev": "Chráněné bydlení Moravice",
+          "poskytovatel": {
+            "nazev": "Zámek Dolní Životice, příspěvková organizace",
+            "ico": "71197052"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/15",
+            "nazev": "chráněné bydlení"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 12
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2013-08-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.zamekdolnizivotice.cz"
+            ],
+            "emaily": [
+              "chbmoravice@zamekdz.cz",
+              "posta@zamekdz.cz"
+            ],
+            "telefony": [
+              "558 877 827",
+              "730 580 005",
+              "555 502 561",
+              "733 612 057"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-11338865",
       "kodAdresnihoMista": 11338865,
       "adresa": {
@@ -76487,6 +77273,44 @@
               "705 594 891",
               "499 817 366",
               "737 781 178"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7709",
+          "zdroj": "MPSV",
+          "nazev": "Terénní odlehčovací služba",
+          "poskytovatel": {
+            "nazev": "Oblastní charita Trutnov",
+            "ico": "43465439"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/8",
+            "nazev": "odlehčovací služby"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "trutnov.charita.cz"
+            ],
+            "emaily": [
+              "charita@tu.hk.charitas.cz"
+            ],
+            "telefony": [
+              "499 817 366"
             ]
           }
         },
@@ -79995,6 +80819,44 @@
               "571 448 026",
               "797 864 968",
               "737 636 926"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7645",
+          "zdroj": "MPSV",
+          "nazev": "Stacionář Magnolia Ratiboř",
+          "poskytovatel": {
+            "nazev": "Charita Vsetín",
+            "ico": "44740778"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 10
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "http://www.vsetin.caritas.cz"
+            ],
+            "emaily": [
+              "reditel@vsetin.charita.cz"
+            ],
+            "telefony": [
+              "571411709"
             ]
           }
         }
@@ -94296,6 +95158,129 @@
       ]
     },
     {
+      "id": "misto-7019629",
+      "kodAdresnihoMista": 7019629,
+      "adresa": {
+        "ulice": "nábřeží Jana Seitze",
+        "cisloDomovni": 131,
+        "cisloOrientacni": null,
+        "psc": "34201",
+        "obec": "Sušice",
+        "kodObce": "557153",
+        "castObce": "Sušice III",
+        "okres": "Klatovy",
+        "kodOkresu": "CZ0322",
+        "kraj": "Plzeňský kraj",
+        "kodKraje": "CZ032"
+      },
+      "souradnice": {
+        "lat": 49.2311616,
+        "lng": 13.5227269
+      },
+      "kategorie": [
+        "domovy",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-1742",
+          "zdroj": "MPSV",
+          "nazev": "Domov důchodců Sušice, příspěvková organizace",
+          "poskytovatel": {
+            "nazev": "Sociální služby Města Sušice, příspěvková organizace",
+            "ico": "49207482"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/8",
+            "nazev": "odlehčovací služby"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 4
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 3
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2007-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.socialni-susice.cz"
+            ],
+            "emaily": [
+              "info@socialni-susice.cz"
+            ],
+            "telefony": [
+              "376 547 312",
+              "376 526 693"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-4843",
+          "zdroj": "MPSV",
+          "nazev": "Domov důchodců",
+          "poskytovatel": {
+            "nazev": "Sociální služby Města Sušice, příspěvková organizace",
+            "ico": "49207482"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/14",
+            "nazev": "domovy se zvláštním režimem"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 33
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2013-10-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.socialni-susice.cz"
+            ],
+            "emaily": [
+              "info@socialni-susice.cz"
+            ],
+            "telefony": [
+              "376547313",
+              "376547312",
+              "376547318",
+              "376547315",
+              "376547311",
+              "376547317",
+              "376547319",
+              "376547314",
+              "376547316"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-7005911",
       "kodAdresnihoMista": 7005911,
       "adresa": {
@@ -94504,79 +95489,6 @@
             "telefony": [
               "376 526 693",
               "723 857 194"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "misto-7019629",
-      "kodAdresnihoMista": 7019629,
-      "adresa": {
-        "ulice": "nábřeží Jana Seitze",
-        "cisloDomovni": 131,
-        "cisloOrientacni": null,
-        "psc": "34201",
-        "obec": "Sušice",
-        "kodObce": "557153",
-        "castObce": "Sušice III",
-        "okres": "Klatovy",
-        "kodOkresu": "CZ0322",
-        "kraj": "Plzeňský kraj",
-        "kodKraje": "CZ032"
-      },
-      "souradnice": {
-        "lat": 49.2311616,
-        "lng": 13.5227269
-      },
-      "kategorie": [
-        "domovy"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "mpsv-4843",
-          "zdroj": "MPSV",
-          "nazev": "Domov důchodců",
-          "poskytovatel": {
-            "nazev": "Sociální služby Města Sušice, příspěvková organizace",
-            "ico": "49207482"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/14",
-            "nazev": "domovy se zvláštním režimem"
-          },
-          "formy": [
-            {
-              "forma": "pob",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "luzka",
-                  "typNazev": "Počet lůžek",
-                  "pocet": 33
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2013-10-01",
-          "datumPoskytovaniDo": null,
-          "kontakt": {
-            "weby": [
-              "www.socialni-susice.cz"
-            ],
-            "emaily": [
-              "info@socialni-susice.cz"
-            ],
-            "telefony": [
-              "376547313",
-              "376547312",
-              "376547318",
-              "376547315",
-              "376547311",
-              "376547317",
-              "376547319",
-              "376547314",
-              "376547316"
             ]
           }
         }
@@ -97034,6 +97946,90 @@
             ],
             "telefony": [
               "733 468 074"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-11619228",
+      "kodAdresnihoMista": 11619228,
+      "adresa": {
+        "ulice": "Jana Palacha",
+        "cisloDomovni": 144,
+        "cisloOrientacni": null,
+        "psc": "28401",
+        "obec": "Kutná Hora",
+        "kodObce": "533955",
+        "castObce": "Šipší",
+        "okres": "Kutná Hora",
+        "kodOkresu": "CZ0205",
+        "kraj": "Středočeský kraj",
+        "kodKraje": "CZ020"
+      },
+      "souradnice": {
+        "lat": 49.9618816,
+        "lng": 15.2744565
+      },
+      "kategorie": [
+        "pecovatelske",
+        "poradenstvi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-6397",
+          "zdroj": "MPSV",
+          "nazev": "Člověk v tísni, o.p.s. - OSP Středočeský kraj",
+          "poskytovatel": {
+            "nazev": "Člověk v tísni, o.p.s.",
+            "ico": "25755277"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/1",
+            "nazev": "odborné sociální poradenství"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 11
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2021-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.clovekvtisni.cz"
+            ],
+            "emaily": [
+              "katerina.hulova@clovekvtisni.cz",
+              "hana.pelcova@clovekvtisni.cz",
+              "iva.cervova@clovekvtisni.cz",
+              "katerina.hovorkova@clovekvtisni.cz",
+              "helena.sebkova@clovekvtisni.cz"
+            ],
+            "telefony": [
+              "774 321 724",
+              "778 473 013",
+              "702 182 857",
+              "775 449 670",
+              "702 182 871"
             ]
           }
         }
@@ -100763,11 +101759,50 @@
       },
       "kategorie": [
         "pecovatelske",
+        "poradenstvi",
         "terenni",
         "zdravi"
       ],
       "poskytujeZdravotniPeci": false,
       "sluzby": [
+        {
+          "id": "mpsv-1878",
+          "zdroj": "MPSV",
+          "nazev": "Poradna pro pečující",
+          "poskytovatel": {
+            "nazev": "Charita Písek",
+            "ico": "43852564"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/1",
+            "nazev": "odborné sociální poradenství"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "1992-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "https://pisek.charita.cz/jak-pomahame/pobocka-pisek/oblastni-poradna-pisek/"
+            ],
+            "emaily": [
+              "oblastniporadna@pisek.charita.cz"
+            ],
+            "telefony": [
+              "605 526 359"
+            ]
+          }
+        },
         {
           "id": "mpsv-1879",
           "zdroj": "MPSV",
@@ -104224,6 +105259,10 @@
           "id": "mpsv-4339",
           "zdroj": "MPSV",
           "nazev": "Poradna pro občany v nesnázích",
+          "zarizeni": [
+            "Poradna pro občany v nesnázích",
+            "Terén pro ohrožené osoby"
+          ],
           "poskytovatel": {
             "nazev": "Diakonie ČCE - středisko Západní Čechy",
             "ico": "45331154"
@@ -129436,75 +130475,6 @@
       ]
     },
     {
-      "id": "misto-4429257",
-      "kodAdresnihoMista": 4429257,
-      "adresa": {
-        "ulice": null,
-        "cisloDomovni": 33,
-        "cisloOrientacni": null,
-        "psc": "74784",
-        "obec": "Moravice",
-        "kodObce": "569097",
-        "castObce": "Moravice",
-        "okres": "Opava",
-        "kodOkresu": "CZ0805",
-        "kraj": "Moravskoslezský kraj",
-        "kodKraje": "CZ080"
-      },
-      "souradnice": {
-        "lat": 49.8583614,
-        "lng": 17.720822
-      },
-      "kategorie": [
-        "domovy"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "mpsv-4667",
-          "zdroj": "MPSV",
-          "nazev": "Chráněné bydlení Moravice",
-          "poskytovatel": {
-            "nazev": "Zámek Dolní Životice, příspěvková organizace",
-            "ico": "71197052"
-          },
-          "druhSluzby": {
-            "kod": "DruhSocialniSluzby/15",
-            "nazev": "chráněné bydlení"
-          },
-          "formy": [
-            {
-              "forma": "pob",
-              "kapacitaRegistrovana": [
-                {
-                  "typ": "luzka",
-                  "typNazev": "Počet lůžek",
-                  "pocet": 12
-                }
-              ]
-            }
-          ],
-          "datumPoskytovaniOd": "2013-08-01",
-          "datumPoskytovaniDo": null,
-          "kontakt": {
-            "weby": [
-              "www.zamekdolnizivotice.cz"
-            ],
-            "emaily": [
-              "chbmoravice@zamekdz.cz",
-              "posta@zamekdz.cz"
-            ],
-            "telefony": [
-              "558 877 827",
-              "730 580 005",
-              "555 502 561",
-              "733 612 057"
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "misto-80042415",
       "kodAdresnihoMista": 80042415,
       "adresa": {
@@ -145236,6 +146206,115 @@
           "id": "mpsv-3267",
           "zdroj": "MPSV",
           "nazev": "Poradna Národní rady osob se zdravotním postižením ČR",
+          "poskytovatel": {
+            "nazev": "Národní rada osob se zdravotním postižením ČR, z.s.",
+            "ico": "70856478"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/1",
+            "nazev": "odborné sociální poradenství"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 30
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 20
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2006-11-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.nrzp.cz"
+            ],
+            "emaily": [
+              "poradnanrzp@nrzp.cz",
+              "poradnaplzen@nrzp.cz",
+              "poradanaolomouc@nrzp.cz",
+              "poradnaostrava@nrzp.cz",
+              "poradnabrno@nrzp.cz",
+              "poradnapardubice@nrzp.cz",
+              "poradnacb3@nrzp.cz",
+              "poradnacb@nrzp.cz",
+              "poradnaotrokovice@nrzp.cz",
+              "poradnaliberec@nrzp.cz",
+              "poradnaslany@nrzp.cz",
+              "poradnajihlava@nrzp.cz",
+              "poradnausti@nrzp.cz",
+              "poradnahradec@nrzp.cz"
+            ],
+            "telefony": [
+              "736751204",
+              "736751206",
+              "585242865",
+              "266753427",
+              "736751217",
+              "466952423",
+              "736751214",
+              "736751210",
+              "542214111",
+              "377224879",
+              "596110282",
+              "542214110",
+              "230234957 230234956",
+              "383 134 006",
+              "736 751 209",
+              "739 577 168",
+              "731 504 057",
+              "605 918 252",
+              "777 572 365",
+              "735 129 252",
+              "605 498 472"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-19187581",
+      "kodAdresnihoMista": 19187581,
+      "adresa": {
+        "ulice": "Plynárenská",
+        "cisloDomovni": 499,
+        "cisloOrientacni": "1",
+        "psc": "60200",
+        "obec": "Brno",
+        "kodObce": "582786",
+        "castObce": "Zábrdovice",
+        "okres": "Brno-město",
+        "kodOkresu": "CZ0642",
+        "kraj": "Jihomoravský kraj",
+        "kodKraje": "CZ064"
+      },
+      "souradnice": {
+        "lat": 49.1969524,
+        "lng": 16.6263535
+      },
+      "kategorie": [
+        "pecovatelske",
+        "poradenstvi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-3267",
+          "zdroj": "MPSV",
+          "nazev": "Poradna Národní rady osob se zdravotním postižením v ČR",
           "poskytovatel": {
             "nazev": "Národní rada osob se zdravotním postižením ČR, z.s.",
             "ico": "70856478"
@@ -169793,6 +170872,71 @@
       ]
     },
     {
+      "id": "misto-80148848",
+      "kodAdresnihoMista": 80148848,
+      "adresa": {
+        "ulice": "Makarenkova",
+        "cisloDomovni": 621,
+        "cisloOrientacni": "21",
+        "psc": "73506",
+        "obec": "Karviná",
+        "kodObce": "598917",
+        "castObce": "Nové Město",
+        "okres": "Karviná",
+        "kodOkresu": "CZ0803",
+        "kraj": "Moravskoslezský kraj",
+        "kodKraje": "CZ080"
+      },
+      "souradnice": {
+        "lat": null,
+        "lng": null
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7641",
+          "zdroj": "MPSV",
+          "nazev": "Senevida Karviná",
+          "poskytovatel": {
+            "nazev": "ALZHEIMER HOME z.ú.",
+            "ico": "03593207"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/13",
+            "nazev": "domovy pro seniory"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 20
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.senevida.cz"
+            ],
+            "emaily": [
+              "info@senevida.cz"
+            ],
+            "telefony": [
+              "734 636 254"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-26203391",
       "kodAdresnihoMista": 26203391,
       "adresa": {
@@ -171057,6 +172201,158 @@
               "776 562 207",
               "608 064 351",
               "771 226 508"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-5674565",
+      "kodAdresnihoMista": 5674565,
+      "adresa": {
+        "ulice": "U Hřiště",
+        "cisloDomovni": 1075,
+        "cisloOrientacni": null,
+        "psc": "56501",
+        "obec": "Choceň",
+        "kodObce": "580350",
+        "castObce": "Choceň",
+        "okres": "Ústí nad Orlicí",
+        "kodOkresu": "CZ0534",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 50.0011313,
+        "lng": 16.2180639
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7716",
+          "zdroj": "MPSV",
+          "nazev": "Naproti",
+          "poskytovatel": {
+            "nazev": "RODINNÉ CENTRUM SRDÍČKO z.s.",
+            "ico": "27052982"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/29",
+            "nazev": "sociálně aktivizační služby pro seniory a osoby se zdravotním postižením"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 25
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.srdicko.jbuo.cz"
+            ],
+            "emaily": [
+              "rcsrdicko@jbuo.cz"
+            ],
+            "telefony": [
+              "778 788 402"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-24736341",
+      "kodAdresnihoMista": 24736341,
+      "adresa": {
+        "ulice": "Mistra Jaroslava Kociana",
+        "cisloDomovni": 53,
+        "cisloOrientacni": null,
+        "psc": "56201",
+        "obec": "Ústí nad Orlicí",
+        "kodObce": "579891",
+        "castObce": "Ústí nad Orlicí",
+        "okres": "Ústí nad Orlicí",
+        "kodOkresu": "CZ0534",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 49.9751567,
+        "lng": 16.3947152
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7716",
+          "zdroj": "MPSV",
+          "nazev": "Naproti",
+          "poskytovatel": {
+            "nazev": "RODINNÉ CENTRUM SRDÍČKO z.s.",
+            "ico": "27052982"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/29",
+            "nazev": "sociálně aktivizační služby pro seniory a osoby se zdravotním postižením"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 25
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.srdicko.jbuo.cz"
+            ],
+            "emaily": [
+              "rcsrdicko@jbuo.cz"
+            ],
+            "telefony": [
+              "778 788 402"
             ]
           }
         }
@@ -184263,6 +185559,82 @@
       ]
     },
     {
+      "id": "misto-22301097",
+      "kodAdresnihoMista": 22301097,
+      "adresa": {
+        "ulice": "Umělecká",
+        "cisloDomovni": 588,
+        "cisloOrientacni": "6",
+        "psc": "17000",
+        "obec": "Praha",
+        "kodObce": "554782",
+        "castObce": "Holešovice",
+        "okres": null,
+        "kodOkresu": null,
+        "kraj": "Hlavní město Praha",
+        "kodKraje": "CZ010"
+      },
+      "souradnice": {
+        "lat": 50.1020695,
+        "lng": 14.4279021
+      },
+      "kategorie": [
+        "pecovatelske",
+        "poradenstvi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7724",
+          "zdroj": "MPSV",
+          "nazev": "Poradna Centra LOCIKA",
+          "poskytovatel": {
+            "nazev": "Centrum LOCIKA, z.ú.",
+            "ico": "05268800"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/1",
+            "nazev": "odborné sociální poradenství"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "https://www.centrumlocika.cz/"
+            ],
+            "emaily": [
+              "poradna@centrumlocika.cz"
+            ],
+            "telefony": [
+              "+420601500196"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-80088273",
       "kodAdresnihoMista": 80088273,
       "adresa": {
@@ -187784,6 +189156,7 @@
         "lng": 13.7837603
       },
       "kategorie": [
+        "domovy",
         "pecovatelske",
         "terenni",
         "zdravi"
@@ -187825,6 +189198,44 @@
             ],
             "telefony": [
               "605 230 669"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7715",
+          "zdroj": "MPSV",
+          "nazev": "Paracelsus OLS, s.r.o - DZR",
+          "poskytovatel": {
+            "nazev": "PARACELSUS OLD, s.r.o.",
+            "ico": "07979592"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/8",
+            "nazev": "odlehčovací služby"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 29
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-06-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.paracelsus.cz"
+            ],
+            "emaily": [
+              "vedeni.old@paracelsus.cz"
+            ],
+            "telefony": [
+              "774 174 929"
             ]
           }
         },
@@ -190190,6 +191601,70 @@
             ],
             "telefony": [
               "734440081"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-1182391",
+      "kodAdresnihoMista": 1182391,
+      "adresa": {
+        "ulice": "Školní",
+        "cisloDomovni": 50,
+        "cisloOrientacni": null,
+        "psc": "28941",
+        "obec": "Pňov-Předhradí",
+        "kodObce": "537675",
+        "castObce": "Předhradí",
+        "okres": "Kolín",
+        "kodOkresu": "CZ0204",
+        "kraj": "Středočeský kraj",
+        "kodKraje": "CZ020"
+      },
+      "souradnice": {
+        "lat": 50.09032,
+        "lng": 15.1490079
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": true,
+      "sluzby": [
+        {
+          "id": "mpsv-7726",
+          "zdroj": "MPSV",
+          "nazev": "Rezidence Vitalis, z.ú.",
+          "poskytovatel": {
+            "nazev": "Rezidence Vitalis, z.ú.",
+            "ico": "10899774"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/13",
+            "nazev": "domovy pro seniory"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 17
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "seemannova@domovpredhradi.cz",
+              "farkas.ml@domovpredhradi.cz"
+            ],
+            "telefony": [
+              "725 820 707"
             ]
           }
         }
@@ -193382,6 +194857,7 @@
         "lng": null
       },
       "kategorie": [
+        "pecovatelske",
         "terenni"
       ],
       "poskytujeZdravotniPeci": false,
@@ -193421,6 +194897,110 @@
             ],
             "telefony": [
               "222 319 511"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7601",
+          "zdroj": "MPSV",
+          "nazev": "SESTŘIČKA.CZ - PEČOVATELKA, z.ú.",
+          "poskytovatel": {
+            "nazev": "SESTŘIČKA.CZ - PEČOVATELKA z.ú.",
+            "ico": "07590369"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.pecovatelka.cz"
+            ],
+            "emaily": [
+              "michaela.weinertova@ambeat.cz"
+            ],
+            "telefony": [
+              "771 274 656"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-23899204",
+      "kodAdresnihoMista": 23899204,
+      "adresa": {
+        "ulice": "Gočárova třída",
+        "cisloDomovni": 1620,
+        "cisloOrientacni": "30",
+        "psc": "50002",
+        "obec": "Hradec Králové",
+        "kodObce": "569810",
+        "castObce": "Pražské Předměstí",
+        "okres": "Hradec Králové",
+        "kodOkresu": "CZ0521",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.2115644,
+        "lng": 15.8180735
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7600",
+          "zdroj": "MPSV",
+          "nazev": "SESTŘIČKA.CZ - PEČOVATELKA, z.ú.",
+          "poskytovatel": {
+            "nazev": "SESTŘIČKA.CZ - PEČOVATELKA z.ú.",
+            "ico": "07590369"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.pecovatelka.cz"
+            ],
+            "emaily": [
+              "michaela.weinertova@ambeat.cz"
+            ],
+            "telefony": [
+              "771 274 656"
             ]
           }
         }
@@ -194706,6 +196286,69 @@
       ]
     },
     {
+      "id": "misto-24502171",
+      "kodAdresnihoMista": 24502171,
+      "adresa": {
+        "ulice": "Farského",
+        "cisloDomovni": 638,
+        "cisloOrientacni": "14",
+        "psc": "32600",
+        "obec": "Plzeň",
+        "kodObce": "554791",
+        "castObce": "Východní Předměstí",
+        "okres": "Plzeň-město",
+        "kodOkresu": "CZ0323",
+        "kraj": "Plzeňský kraj",
+        "kodKraje": "CZ032"
+      },
+      "souradnice": {
+        "lat": 49.7357824,
+        "lng": 13.3911566
+      },
+      "kategorie": [
+        "terenni"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7573",
+          "zdroj": "MPSV",
+          "nazev": "Kapka klidu, z.ú.",
+          "poskytovatel": {
+            "nazev": "Kapka klidu, z.ú.",
+            "ico": "24374261"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/8",
+            "nazev": "odlehčovací služby"
+          },
+          "formy": [
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 2
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "kapka-klidu@seznam.cz"
+            ],
+            "telefony": [
+              "608 269 197"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-14737426",
       "kodAdresnihoMista": 14737426,
       "adresa": {
@@ -195385,6 +197028,109 @@
       ]
     },
     {
+      "id": "misto-27763331",
+      "kodAdresnihoMista": 27763331,
+      "adresa": {
+        "ulice": "Obce Ležáků",
+        "cisloDomovni": 166,
+        "cisloOrientacni": null,
+        "psc": "53701",
+        "obec": "Chrudim",
+        "kodObce": "571164",
+        "castObce": "Chrudim III",
+        "okres": "Chrudim",
+        "kodOkresu": "CZ0531",
+        "kraj": "Pardubický kraj",
+        "kodKraje": "CZ053"
+      },
+      "souradnice": {
+        "lat": 49.9390031,
+        "lng": 15.7934547
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7664",
+          "zdroj": "MPSV",
+          "nazev": "DZR Chrudim s.r.o.",
+          "poskytovatel": {
+            "nazev": "DZR Chrudim s.r.o.",
+            "ico": "22594256"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/13",
+            "nazev": "domovy pro seniory"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 20
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.SeniorGarden.cz"
+            ],
+            "emaily": [
+              "jdusek@seniorgarden.cz"
+            ],
+            "telefony": [
+              "725 499 999"
+            ]
+          }
+        },
+        {
+          "id": "mpsv-7666",
+          "zdroj": "MPSV",
+          "nazev": "DZR Chrudim s.r.o.",
+          "poskytovatel": {
+            "nazev": "DZR Chrudim s.r.o.",
+            "ico": "22594256"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/8",
+            "nazev": "odlehčovací služby"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 5
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "www.SeniorGarden.cz"
+            ],
+            "emaily": [
+              "jdusek@seniorgarden.cz"
+            ],
+            "telefony": [
+              "725 499 999"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "misto-21876525",
       "kodAdresnihoMista": 21876525,
       "adresa": {
@@ -195652,6 +197398,285 @@
             ],
             "telefony": [
               "591 155 650"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-2398028",
+      "kodAdresnihoMista": 2398028,
+      "adresa": {
+        "ulice": "Sluneční",
+        "cisloDomovni": 377,
+        "cisloOrientacni": null,
+        "psc": "54371",
+        "obec": "Hostinné",
+        "kodObce": "579297",
+        "castObce": "Hostinné",
+        "okres": "Trutnov",
+        "kodOkresu": "CZ0525",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.5393565,
+        "lng": 15.7383403
+      },
+      "kategorie": [
+        "domovy"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7699",
+          "zdroj": "MPSV",
+          "nazev": "Domov seniorů Sluneční, příspěvková organizace",
+          "poskytovatel": {
+            "nazev": "Domov seniorů Sluneční, příspěvková organizace",
+            "ico": "24530310"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/13",
+            "nazev": "domovy pro seniory"
+          },
+          "formy": [
+            {
+              "forma": "pob",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "luzka",
+                  "typNazev": "Počet lůžek",
+                  "pocet": 50
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [
+              "domovslunecni.cz"
+            ],
+            "emaily": [
+              "reditel@domovslunecni.cz"
+            ],
+            "telefony": [
+              "601 273 133"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-80152428",
+      "kodAdresnihoMista": 80152428,
+      "adresa": {
+        "ulice": null,
+        "cisloDomovni": 64,
+        "cisloOrientacni": null,
+        "psc": "38773",
+        "obec": "Krajníčko",
+        "kodObce": "536342",
+        "castObce": "Krajníčko",
+        "okres": "Strakonice",
+        "kodOkresu": "CZ0316",
+        "kraj": "Jihočeský kraj",
+        "kodKraje": "CZ031"
+      },
+      "souradnice": {
+        "lat": null,
+        "lng": null
+      },
+      "kategorie": [],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7701",
+          "zdroj": "MPSV",
+          "nazev": "Denní stacionář Krajmíčko",
+          "poskytovatel": {
+            "nazev": "Libris, z.ú.",
+            "ico": "23983574"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/10",
+            "nazev": "denní stacionáře"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 10
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "fundova.barbora@seznam.cz"
+            ],
+            "telefony": [
+              "777 620 028"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "misto-2313391",
+      "kodAdresnihoMista": 2313391,
+      "adresa": {
+        "ulice": "Pražská",
+        "cisloDomovni": 1343,
+        "cisloOrientacni": null,
+        "psc": "54301",
+        "obec": "Vrchlabí",
+        "kodObce": "579858",
+        "castObce": "Vrchlabí",
+        "okres": "Trutnov",
+        "kodOkresu": "CZ0525",
+        "kraj": "Královéhradecký kraj",
+        "kodKraje": "CZ052"
+      },
+      "souradnice": {
+        "lat": 50.6146009,
+        "lng": 15.6057249
+      },
+      "kategorie": [
+        "pecovatelske",
+        "terenni",
+        "zdravi"
+      ],
+      "poskytujeZdravotniPeci": false,
+      "sluzby": [
+        {
+          "id": "mpsv-7702",
+          "zdroj": "MPSV",
+          "nazev": "Pečovatelská služba",
+          "poskytovatel": {
+            "nazev": "Centrum sociální pomoci Vrchlabí, p.o.",
+            "ico": "23877618"
+          },
+          "druhSluzby": {
+            "kod": "DruhSocialniSluzby/4",
+            "nazev": "pečovatelská služba"
+          },
+          "formy": [
+            {
+              "forma": "amb",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 1
+                }
+              ]
+            },
+            {
+              "forma": "ter",
+              "kapacitaRegistrovana": [
+                {
+                  "typ": "klient",
+                  "typNazev": "Počet klientů",
+                  "pocet": 11
+                }
+              ]
+            }
+          ],
+          "datumPoskytovaniOd": "2027-01-01",
+          "datumPoskytovaniDo": null,
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "noskovavendula@pomahamevrchlabi.cz"
+            ],
+            "telefony": [
+              "775 911 177"
+            ]
+          }
+        },
+        {
+          "id": "uzis-93975",
+          "zdroj": "UZIS",
+          "nazev": "Bc. Renata Farská",
+          "poskytovatel": {
+            "nazev": "Bc. Renata Farská",
+            "ico": "75139367"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "Renata.Farska@seznam.cz"
+            ],
+            "telefony": [
+              "+420605927372"
+            ]
+          }
+        },
+        {
+          "id": "uzis-93974",
+          "zdroj": "UZIS",
+          "nazev": "Blanka Říhová",
+          "poskytovatel": {
+            "nazev": "Blanka Říhová",
+            "ico": "69154546"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "rihova.blanka@tiscali.cz"
+            ],
+            "telefony": [
+              "+420604657747"
+            ]
+          }
+        },
+        {
+          "id": "uzis-35397",
+          "zdroj": "UZIS",
+          "nazev": "Irena Farská",
+          "poskytovatel": {
+            "nazev": "Irena Farská",
+            "ico": "60152745"
+          },
+          "druhSluzby": {
+            "kod": "350",
+            "nazev": "Domácí zdravotní péče"
+          },
+          "oborPece": "Všeobecná sestra",
+          "oboryPece": [
+            "Všeobecná sestra"
+          ],
+          "kontakt": {
+            "weby": [],
+            "emaily": [
+              "Renata.Farska@seznam.cz"
+            ],
+            "telefony": [
+              "+420603724057"
             ]
           }
         }
@@ -221054,112 +223079,6 @@
               "eliskamarsikova@seznam.cz"
             ],
             "telefony": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "misto-2313391",
-      "kodAdresnihoMista": 2313391,
-      "adresa": {
-        "ulice": "Pražská",
-        "cisloDomovni": null,
-        "cisloOrientacni": "1343",
-        "psc": "54301",
-        "obec": "Vrchlabí",
-        "kodObce": "579858",
-        "castObce": null,
-        "okres": "Trutnov",
-        "kodOkresu": "CZ0525",
-        "kraj": "Královéhradecký kraj",
-        "kodKraje": "CZ052"
-      },
-      "souradnice": {
-        "lat": 50.6145987,
-        "lng": 15.6057337
-      },
-      "kategorie": [
-        "terenni",
-        "zdravi"
-      ],
-      "poskytujeZdravotniPeci": false,
-      "sluzby": [
-        {
-          "id": "uzis-93974",
-          "zdroj": "UZIS",
-          "nazev": "Blanka Říhová",
-          "poskytovatel": {
-            "nazev": "Blanka Říhová",
-            "ico": "69154546"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [],
-            "emaily": [
-              "rihova.blanka@tiscali.cz"
-            ],
-            "telefony": [
-              "+420604657747"
-            ]
-          }
-        },
-        {
-          "id": "uzis-35397",
-          "zdroj": "UZIS",
-          "nazev": "Irena Farská",
-          "poskytovatel": {
-            "nazev": "Irena Farská",
-            "ico": "60152745"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [],
-            "emaily": [
-              "Renata.Farska@seznam.cz"
-            ],
-            "telefony": [
-              "+420603724057"
-            ]
-          }
-        },
-        {
-          "id": "uzis-93975",
-          "zdroj": "UZIS",
-          "nazev": "Bc. Renata Farská",
-          "poskytovatel": {
-            "nazev": "Bc. Renata Farská",
-            "ico": "75139367"
-          },
-          "druhSluzby": {
-            "kod": "350",
-            "nazev": "Domácí zdravotní péče"
-          },
-          "oborPece": "Všeobecná sestra",
-          "oboryPece": [
-            "Všeobecná sestra"
-          ],
-          "kontakt": {
-            "weby": [],
-            "emaily": [
-              "Renata.Farska@seznam.cz"
-            ],
-            "telefony": [
-              "+420605927372"
-            ]
           }
         }
       ]
